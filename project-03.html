@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Personal Link Hub — BlueOrbit Labs project.">
+<title>Personal Link Hub — BlueOrbit Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.project-detail-page{background:#050608;color:#fff}.project-detail-container{width:min(calc(100% - 80px),1240px);margin:auto}
+.project-detail-hero{padding:160px 0 90px}.project-back{color:#737a84;font-size:10px;text-transform:uppercase;letter-spacing:.12em;text-decoration:none}
+.project-detail-heading{display:grid;grid-template-columns:1.15fr .6fr;gap:100px;align-items:end;margin-top:70px}
+.project-detail-number,.project-section-label,.project-live-label{color:var(--blue);font-size:9px;text-transform:uppercase;letter-spacing:.16em}
+.project-detail-heading h1{margin:20px 0 0;font-family:"Space Grotesk";font-size:clamp(58px,8vw,110px);line-height:.88;letter-spacing:-.07em;font-weight:500}
+.project-detail-heading h1 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.4)}
+.project-detail-heading>p{max-width:390px;margin:0;color:#737a84;font-size:13px;line-height:1.85}
+.project-main-preview{width:82%;margin:70px auto 0;padding:14px;background:#090b0f;border:1px solid rgba(255,255,255,.08)}
+.project-main-preview img{display:block;width:100%;max-height:620px;object-fit:contain;background:#07090c}
+.project-meta-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.project-meta-grid>div{min-height:105px;padding:22px 24px;border-right:1px solid var(--border)}.project-meta-grid>div:first-child{padding-left:0}.project-meta-grid>div:last-child{border:0}
+.project-meta-grid span{display:block;margin-bottom:12px;color:#505761;font-size:9px;text-transform:uppercase;letter-spacing:.13em}.project-meta-grid strong{color:#b8bec6;font-family:"Space Grotesk";font-size:12px;font-weight:500}
+.project-overview,.project-gallery,.project-live{padding:100px 0;border-top:1px solid var(--border)}.project-overview-grid{display:grid;grid-template-columns:.9fr .75fr;gap:110px;margin-top:55px}
+.project-overview-grid h2{margin:0;font-family:"Space Grotesk";font-size:clamp(40px,5vw,70px);line-height:.95;letter-spacing:-.06em;font-weight:500}.project-overview-grid h2 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.4)}
+.project-overview-grid p{margin:0;color:#737a84;font-size:13px;line-height:1.85}
+.project-gallery-main{width:76%;margin:45px auto 0;padding:12px;background:#090b0f;border:1px solid rgba(255,255,255,.08)}.project-gallery-main img{display:block;width:100%;max-height:560px;object-fit:contain}
+.project-live-inner{display:flex;align-items:center;justify-content:space-between;gap:50px}.project-live h2{margin:20px 0 0;font-family:"Space Grotesk";font-size:clamp(40px,6vw,78px);line-height:.92;letter-spacing:-.065em;font-weight:500}.project-live h2 em{display:block;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.4);font-style:normal}
+.project-live-button{display:flex;align-items:center;gap:28px;padding:15px 16px 15px 22px;border:1px solid rgba(255,255,255,.12);border-radius:100px;color:#fff;text-decoration:none;font-size:11px}.project-live-button span:last-child{width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--blue)}
+@media(max-width:800px){.project-detail-container{width:calc(100% - 40px)}.project-detail-hero{padding:125px 0 70px}.project-detail-heading,.project-overview-grid{grid-template-columns:1fr;gap:40px}.project-main-preview,.project-gallery-main{width:100%}.project-meta-grid{grid-template-columns:1fr}.project-meta-grid>div{border-right:0;border-top:1px solid var(--border);padding:18px 0;min-height:auto}.project-meta-grid>div:first-child{border-top:0}.project-live-inner{align-items:flex-start;flex-direction:column}.project-live-button{width:100%;justify-content:space-between}}
+</style></head>
+<body class="project-detail-page">
+<div class="cursor"></div><div class="cursor-follower"></div>
+<header class="navbar"><div class="nav-container">
+<a href="index.html#home" class="logo magnetic"><span class="logo-mark"><span></span></span><span class="logo-text">BlueOrbit<span>Labs</span></span></a>
+<nav class="nav-links"><a href="index.html#home" class="nav-link">Home</a><a href="index.html#about" class="nav-link">About</a><a href="index.html#services" class="nav-link">Services</a><a href="index.html#work" class="nav-link active">Work</a><a href="index.html#contact" class="nav-link">Contact</a></nav>
+<a href="index.html#contact" class="nav-cta magnetic">Let's Talk <span>↗</span></a></div></header>
+<main><section class="project-detail-hero"><div class="project-detail-container">
+<a href="index.html#work" class="project-back">← Back to selected work</a>
+<div class="project-detail-heading"><div><span class="project-detail-number">03 / UI / WEB DESIGN</span><h1>Personal<span>Link Hub.</span></h1></div><p>A minimal personal link hub connecting a profile, introduction, and social presence in one simple, accessible experience.</p></div>
+<div class="project-main-preview"><img src="assets/Social Links/1.png" alt="Personal Link Hub"></div>
+<div class="project-meta-grid"><div><span>Project</span><strong>Personal Link Hub</strong></div><div><span>Services</span><strong>UI Design / Web Design</strong></div><div><span>Deliverable</span><strong>Responsive Landing Page</strong></div></div>
+</div></section>
+<section class="project-overview"><div class="project-detail-container"><div class="project-section-label">Project Overview</div><div class="project-overview-grid"><h2>One place for everything.<span>Built to be remembered.</span></h2><div><p>A focused landing page designed to bring a personal profile, introduction and social links together without unnecessary visual noise. The interface keeps the experience simple, responsive and easy to navigate.</p></div></div></div></section>
+<section class="project-gallery"><div class="project-detail-container"><div class="project-section-label">Project Preview</div><div class="project-gallery-main"><img src="assets/Social Links/1.png" alt="Personal Link Hub"></div></div></section>
+<section class="project-live"><div class="project-detail-container"><div class="project-live-inner"><div><span class="project-live-label">Need a project?</span><h2>Let's create<span>something strong.</span></h2></div><a href="index.html#contact" class="project-live-button magnetic"><span>Start a project</span><span>↗</span></a></div></div></section></main>
+<footer class="site-footer"><div class="footer-container"><div class="footer-top"><a href="index.html#home" class="footer-logo">BlueOrbit<span>Labs</span></a><p class="footer-tagline">Designing what comes next.</p></div><div class="footer-bottom"><span>© 2026 BlueOrbit Labs</span><span>Made with intention.</span><a href="index.html#home">Back to top ↑</a></div></div></footer>
+<script src="script.js"></script>
+<script>
+/* Return to Work without replaying the homepage preloader. */
+document.querySelectorAll(".project-back").forEach((link) => {
+    link.addEventListener("click", () => {
+        sessionStorage.setItem("blueorbitSkipPreloader", "true");
+    });
+});
+</script>
+</body></html>
