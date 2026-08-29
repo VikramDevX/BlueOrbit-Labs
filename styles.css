@@ -2323,78 +2323,68 @@ min-height:390px;
 
 }
 
-@media(max-width:768px){
+@media (max-width:768px){
 
-.services{
+    .services{
+        padding:100px 0;
+    }
 
-padding:100px 0;
+    /* Match the spacing used in the rest of the website */
+    .services-container{
+        padding:0 22px;
+    }
 
+    .services-header{
+        margin-bottom:50px;
+    }
+
+    .services-grid{
+        gap:22px;
+    }
+
+    .service-card{
+        padding:28px 24px;
+        border-radius:24px;
+        min-height:auto;
+    }
+
+    .service-card-content{
+        margin:28px 0;
+    }
+
+    .service-card-content h3{
+        font-size:2rem;
+    }
+
+    .service-tags{
+        gap:10px;
+    }
+
+    .service-tags span{
+        font-size:.75rem;
+        padding:8px 13px;
+    }
 }
 
-.services-header{
 
-margin-bottom:50px;
+@media (max-width:420px){
 
-}
+    .services-container{
+        padding:0 18px;
+    }
 
-.service-card{
+    .service-card{
+        padding:24px 20px;
+        border-radius:22px;
+    }
 
-padding:26px;
+    .services-heading{
+        font-size:2.2rem;
+    }
 
-border-radius:22px;
-
-min-height:auto;
-
-}
-
-.service-card-content{
-
-margin:28px 0;
-
-}
-
-.service-card-content h3{
-
-font-size:2rem;
-
-}
-
-.service-tags{
-
-gap:10px;
-
-}
-
-.service-tags span{
-
-font-size:.75rem;
-
-padding:8px 13px;
-
-}
-
-}
-
-@media(max-width:420px){
-
-.service-card{
-
-padding:22px;
-
-}
-
-.services-heading{
-
-font-size:2.4rem;
-
-}
-
-.service-card-content h3{
-
-font-size:1.8rem;
-
-}
-
+    .service-card-content h3{
+        font-size:1.7rem;
+    }
 }
 /* =========================================================
    WORK / PORTFOLIO
