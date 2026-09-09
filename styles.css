@@ -504,6 +504,32 @@ body.cursor-hidden .cursor-follower {
     transform: scale(1.05);
 }
 
+.mobile-menu-cta {
+    margin: 8px 0;
+}
+
+.mobile-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 34px;
+    background: var(--blue);
+    color: #ffffff !important;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    box-shadow: 0 10px 25px rgba(var(--accent-rgb), 0.35);
+    transition: background 0.3s ease, transform 0.25s ease, box-shadow 0.3s ease;
+}
+
+.mobile-cta-btn:hover {
+    background: var(--blue-light);
+    transform: scale(1.04);
+    box-shadow: 0 12px 30px rgba(var(--accent-rgb), 0.5);
+}
+
 .mobile-menu-footer {
     display: flex;
     flex-direction: column;
@@ -2667,6 +2693,9 @@ body.cursor-hidden .cursor-follower {
 
 @media (max-width: 900px) {
     .nav-links {
+        display: none;
+    }
+    .navbar .nav-cta {
         display: none;
     }
     .menu-toggle {
