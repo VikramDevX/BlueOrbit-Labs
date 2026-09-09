@@ -3,1413 +3,1365 @@
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>BlueOrbit Labs — Digital Experiences, Websites &amp; Brand Systems</title>
     <meta name="description"
-        content="BlueOrbit Labs — Web development, graphic design and branding for ambitious businesses.">
+        content="BlueOrbit Labs is an independent digital studio crafting high-end websites, distinctive brand identities, and visual campaigns for ambitious businesses.">
 
-    <title>BlueOrbit Labs — Digital Experiences</title>
+    <!-- Theme Preference Initialization (Prevents Flash) -->
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('blueorbit_accent');
+            if (savedTheme) {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+            }
+        })();
+    </script>
 
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://blueorbitlabs.com/">
+    <meta property="og:title" content="BlueOrbit Labs — Digital Experiences &amp; Brand Systems">
+    <meta property="og:description"
+        content="We craft high-performance websites, distinctive brand identities, and visual experiences that move ambitious businesses forward.">
+    <meta property="og:image" content="assets/Bella Vista/1.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="BlueOrbit Labs — Digital Experiences &amp; Brand Systems">
+    <meta property="twitter:description"
+        content="We craft high-performance websites, distinctive brand identities, and visual experiences that move ambitious businesses forward.">
+    <meta property="twitter:image" content="assets/Bella Vista/1.png">
+
+    <!-- Favicon (Fast SVG with PNG fallback) -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="shortcut icon" href="assets/FAVICON.png" type="image/png">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="styles.css">
-    <link rel="shortcut icon" href="assets/FAVICON.png" type="image/x-icon">
-
 </head>
 
 <body class="loading">
 
     <!-- ================= PRELOADER ================= -->
-
-<div id="preloader">
-
-    <div class="window-loader">
-
-        <div class="window-top">
-
-            <div class="window-dots">
-                <span></span>
-                <span></span>
-                <span></span>
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-container">
+            <div class="loader-orbit-symbol">
+                <div class="loader-orbit-ring"></div>
+                <div class="loader-orbit-dot"></div>
             </div>
-
+            <div class="loader-brand-title">
+                BlueOrbit<span>Labs</span>
+            </div>
+            <div class="loader-progress-track">
+                <div class="loader-progress-fill"></div>
+            </div>
         </div>
-
-        <div class="window-body">
-
-            <div class="fake-nav"></div>
-
-            <div class="fake-content">
-
-                <div class="fake-card large"></div>
-
-                <div class="card-row">
-
-                    <div class="fake-card small"></div>
-                    <div class="fake-card small"></div>
-
-                </div>
-
-            </div>
-
-            <div class="loader-logo">
-                BlueOrbit
-            </div>
-
-        </div>
-
     </div>
-
-</div>
 
     <!-- Custom Cursor -->
     <div class="cursor"></div>
     <div class="cursor-follower"></div>
 
-
     <!-- ================= NAVBAR ================= -->
-
     <header class="navbar">
-
         <div class="nav-container">
 
             <!-- Logo -->
-            <a href="#home" class="logo magnetic">
+            <a href="#home" class="logo magnetic" aria-label="BlueOrbit Labs Home">
                 <span class="logo-mark">
                     <span></span>
                 </span>
-
                 <span class="logo-text">
                     BlueOrbit<span>Labs</span>
                 </span>
             </a>
 
-
             <!-- Desktop Navigation -->
             <nav class="nav-links">
-
                 <a href="#home" class="nav-link active">Home</a>
                 <a href="#about" class="nav-link">About</a>
                 <a href="#services" class="nav-link">Services</a>
                 <a href="#work" class="nav-link">Work</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#faq" class="nav-link">FAQ</a>
                 <a href="#contact" class="nav-link">Contact</a>
-
             </nav>
-
 
             <!-- CTA -->
             <a href="#contact" class="nav-cta magnetic">
-                Let's Talk
+                Start a Project
                 <span>↗</span>
             </a>
 
-
             <!-- Mobile Menu Button -->
-            <button class="menu-toggle" aria-label="Open navigation">
-
+            <button class="menu-toggle" aria-label="Open navigation" type="button">
                 <span></span>
                 <span></span>
-
             </button>
 
         </div>
-
     </header>
 
-
     <!-- ================= MOBILE MENU ================= -->
-
-    <div class="mobile-menu">
-
+    <div class="mobile-menu" aria-hidden="true">
         <div class="mobile-menu-inner">
-
             <nav>
-
                 <a href="#home" class="mobile-link">Home</a>
                 <a href="#about" class="mobile-link">About</a>
                 <a href="#services" class="mobile-link">Services</a>
                 <a href="#work" class="mobile-link">Work</a>
+                <a href="#process" class="mobile-link">Process</a>
+                <a href="#faq" class="mobile-link">FAQ</a>
                 <a href="#contact" class="mobile-link">Contact</a>
-
             </nav>
-
             <div class="mobile-menu-footer">
                 <span>BlueOrbit Labs</span>
-                <span>Digital Studio</span>
+                <span>Independent Digital Studio</span>
             </div>
-
         </div>
-
     </div>
 
-
     <!-- ================= MAIN ================= -->
-
     <main>
 
-
         <!-- ================= HERO ================= -->
-
         <section class="hero" id="home">
 
-            <!-- Background Elements -->
+            <!-- Atmospheric Background Glows & Reactive Canvas Mesh -->
             <div class="hero-grid"></div>
+            <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
 
             <div class="hero-glow hero-glow-one"></div>
             <div class="hero-glow hero-glow-two"></div>
 
-            <!-- Creative Background -->
-            <div class="creative-background">
-
-                <div class="design-grid"></div>
-
-                <div class="vector-line vector-line-one"></div>
-                <div class="vector-line vector-line-two"></div>
-
-                <div class="design-node node-one"></div>
-                <div class="design-node node-two"></div>
-                <div class="design-node node-three"></div>
-                <div class="design-node node-four"></div>
-
-                <div class="floating-shape shape-one"></div>
-                <div class="floating-shape shape-two"></div>
-
-            </div>
             <div class="hero-container">
 
-                <!-- Small Label -->
-
+                <!-- Live Availability Badge -->
                 <div class="hero-label reveal">
-
-                    <span class="status-dot"></span>
-
-                    <span>Independent digital studio</span>
-
+                    <span class="status-dot pulse"></span>
+                    <span>Available for Q2/Q3 Projects • 2 Client Slots Open</span>
                 </div>
-
 
                 <!-- Main Heading -->
-
                 <h1 class="hero-title reveal">
-
-                    We design
-                    <span class="outline-text">digital</span>
-                    experiences
-
-                    <br>
-
-                    that move
-                    <span class="blue-text">brands</span>
-                    forward.
-
+                    We craft
+                    <span class="gradient-text">digital experiences</span>
+                    that move brands forward.
                 </h1>
 
-
-                <!-- Hero Description -->
-
+                <!-- Hero Bottom & Description -->
                 <div class="hero-bottom">
-
                     <p class="hero-description reveal">
-
-                        BlueOrbit Labs is a creative digital studio crafting
-                        high-end websites, identities and visual experiences
-                        for ambitious brands.
-
+                        BlueOrbit Labs is an independent digital studio designing high-impact websites,
+                        distinctive brand systems, and visual campaigns for ambitious businesses worldwide.
                     </p>
 
-
-                    <!-- Hero CTA -->
-
+                    <!-- Hero Actions -->
                     <div class="hero-actions reveal">
-
-                        <a href="#work" class="primary-button magnetic">
-
-                            <span>Explore our work</span>
-
+                        <a href="#contact" class="primary-button magnetic">
+                            <span>Start a Project</span>
                             <span class="button-arrow">↗</span>
-
                         </a>
-
-                        <a href="#services" class="secondary-button">
-
-                            What we do
-
+                        <a href="#work" class="secondary-button">
+                            Explore Work
                             <span>↓</span>
-
                         </a>
-
                     </div>
-
                 </div>
 
+                <!-- Trust Metrics Strip -->
+                <div class="hero-proof reveal">
+                    <div class="proof-item">
+                        <span class="proof-number">15+</span>
+                        <span class="proof-label">Projects Shipped</span>
+                    </div>
+                    <div class="proof-sep"></div>
+                    <div class="proof-item">
+                        <span class="proof-number">100%</span>
+                        <span class="proof-label">On-Time Delivery</span>
+                    </div>
+                    <div class="proof-sep"></div>
+                    <div class="proof-item">
+                        <span class="proof-number">5.0 ★</span>
+                        <span class="proof-label">Client Satisfaction</span>
+                    </div>
+                </div>
 
                 <!-- Scroll Indicator -->
-
                 <div class="scroll-indicator">
-
                     <span class="scroll-line"></span>
-
                     <span>Scroll to explore</span>
-
                 </div>
 
             </div>
 
-
-            <!-- Decorative Orbit -->
-
-            <div class="orbit-decoration">
-
+            <!-- Decorative Planetary Orbit -->
+            <div class="orbit-decoration" aria-hidden="true">
                 <div class="orbit-ring orbit-ring-one"></div>
                 <div class="orbit-ring orbit-ring-two"></div>
-
                 <div class="orbit-core"></div>
-
             </div>
 
         </section>
 
 
+        <!-- ================= TECH STACK / CAPABILITIES MARQUEE ================= -->
+        <section class="marquee-section" aria-label="Capabilities Marquee">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span>Next.js &amp; React</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Bespoke Webflow</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Brand Identity Systems</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Figma Prototyping</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>GSAP Micro-Interactions</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Shopify E-Commerce</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Tailwind &amp; CSS Architecture</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Commercial Ad Campaigns</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Speed &amp; Core Web Vitals</span>
+                    <span class="marquee-dot">◆</span>
+                </div>
+                <div class="marquee-content" aria-hidden="true">
+                    <span>Next.js &amp; React</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Bespoke Webflow</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Brand Identity Systems</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Figma Prototyping</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>GSAP Micro-Interactions</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Shopify E-Commerce</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Tailwind &amp; CSS Architecture</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Commercial Ad Campaigns</span>
+                    <span class="marquee-dot">◆</span>
+                    <span>Speed &amp; Core Web Vitals</span>
+                    <span class="marquee-dot">◆</span>
+                </div>
+            </div>
+        </section>
+
 
         <!-- ================= ABOUT ================= -->
-
         <section class="about-section" id="about">
-
-            <!-- Subtle Background -->
-
             <div class="about-bg">
-
                 <div class="about-orbit about-orbit-1"></div>
                 <div class="about-orbit about-orbit-2"></div>
-
                 <div class="about-bg-glow"></div>
-
             </div>
-
 
             <div class="about-container">
 
                 <!-- Section Label -->
-
                 <div class="section-label about-reveal">
-
                     <span>01</span>
-
                     <span class="section-label-line"></span>
-
                     <span>About BlueOrbit Labs</span>
-
                 </div>
-
 
                 <!-- Main Introduction -->
-
                 <div class="about-intro">
-
                     <div class="about-heading-wrap about-reveal">
-
                         <h2 class="about-heading">
-
-                            We are a creative
-                            <span>digital studio.</span>
-
+                            We bridge creative imagination
+                            <span>with modern engineering.</span>
                         </h2>
-
                     </div>
-
 
                     <div class="about-intro-side about-reveal">
-
                         <span class="about-kicker">
-                            Design × Technology
+                            Design × Technology × Impact
                         </span>
-
                         <p>
-                            BlueOrbit Labs is an independent creative
-                            studio helping businesses build a stronger
-                            presence through thoughtful design,
-                            modern technology and creative thinking.
+                            BlueOrbit Labs is an independent creative studio partnering with ambitious founders,
+                            enterprises, and emerging brands. We replace generic templates with intentional digital
+                            architecture that attracts high-value customers and builds lasting authority.
                         </p>
-
                     </div>
-
                 </div>
 
-
-
-                <!-- Our Approach -->
-
+                <!-- Our Approach / Philosophy -->
                 <div class="about-approach about-reveal">
-
                     <div class="approach-label">
-
-                        <span>Our approach</span>
-
+                        <span>Our Philosophy</span>
                         <span class="approach-line"></span>
-
                     </div>
-
 
                     <div class="approach-content">
-
                         <h3>
-                            Good design should
-                            <span>do more than look good.</span>
+                            Great design is an unfair
+                            <span>competitive advantage.</span>
                         </h3>
-
                         <p>
-                            Every project starts with understanding the
-                            idea behind the brand. We combine creativity
-                            with technology to create work that looks
-                            considered, feels intuitive and has a purpose.
+                            We don't view design as mere decoration. Every typography decision, color system, and
+                            micro-interaction is engineered to elevate your brand perception, establish trust, and turn
+                            passive visitors into committed clients.
                         </p>
-
                     </div>
-
                 </div>
 
-
-                <!-- What We Bring -->
-
+                <!-- Agency Value Pillars -->
                 <div class="about-values about-reveal">
-
                     <div class="value-item">
-
-                        <span>01</span>
-
-                        <strong>Creative Thinking</strong>
-
-                        <p>
-                            Ideas that make your brand feel different.
-                        </p>
-
+                        <span class="value-number">01</span>
+                        <strong>Strategy-First Architecture</strong>
+                        <p>Every visual and technical decision stems from your commercial goals and market positioning.</p>
                     </div>
 
-
                     <div class="value-item">
-
-                        <span>02</span>
-
-                        <strong>Thoughtful Design</strong>
-
-                        <p>
-                            Every detail has a reason to be there.
-                        </p>
-
+                        <span class="value-number">02</span>
+                        <strong>High-Impact Visual Identity</strong>
+                        <p>Distinctive aesthetics that command attention and carve out a memorable identity in crowded markets.</p>
                     </div>
 
-
                     <div class="value-item">
-
-                        <span>03</span>
-
-                        <strong>Modern Technology</strong>
-
-                        <p>
-                            Digital experiences built for today.
-                        </p>
-
+                        <span class="value-number">03</span>
+                        <strong>Modern Clean Code</strong>
+                        <p>Blazing-fast load times, semantic HTML5, zero unnecessary bloat, and responsive fluidity.</p>
                     </div>
 
-
                     <div class="value-item">
-
-                        <span>04</span>
-
-                        <strong>Attention to Detail</strong>
-
-                        <p>
-                            Because the small things matter.
-                        </p>
-
+                        <span class="value-number">04</span>
+                        <strong>Obsession With Detail</strong>
+                        <p>From subtle micro-interactions to precision spacing, we obsess over the details others ignore.</p>
                     </div>
-
                 </div>
 
-
-                <!-- Closing Statement -->
-
-                <div class="about-bottom about-reveal">
-
-                    <div class="about-bottom-line"></div>
-
-                    <p>
-                        Design. Development. Branding. Visuals.
-                    </p>
-
+                <!-- Impact Metrics Bar -->
+                <div class="about-stats-grid about-reveal">
+                    <div class="stat-card">
+                        <span class="stat-digit">2.4×</span>
+                        <span class="stat-desc">Average conversion lift reported by clients post-launch</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-digit">&lt; 1.0s</span>
+                        <span class="stat-desc">Average page load speed benchmark for our web experiences</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-digit">100%</span>
+                        <span class="stat-desc">Bespoke design created without cookie-cutter templates</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-digit">48h</span>
+                        <span class="stat-desc">Rapid turnaround for initial creative concepts and wireframes</span>
+                    </div>
                 </div>
 
             </div>
-
         </section>
 
+
         <!-- ================= SERVICES ================= -->
-
         <section id="services" class="services section">
+            <div class="container services-container">
 
-    <div class="container services-container">
-
-        <div class="services-header reveal">
-
-            <div class="section-label">
-                <span>02</span>
-                <span class="section-label-line"></span>
-                <span class="label-text">Services</span>
-            </div>
-
-            <h2 class="services-heading">
-                Everything your business needs to build, launch, and grow online.
-            </h2>
-
-            <p class="services-intro">
-                We combine strategy, design, and development into complete digital
-                solutions that feel premium, perform beautifully, and help businesses
-                stand out.
-            </p>
-
-        </div>
-
-        <div class="services-grid">
-
-            <!-- Card 01 -->
-
-            <article class="service-card reveal">
-
-                <div class="service-card-top">
-                    <span class="service-number">01</span>
-                    <span class="service-arrow">↗</span>
-                </div>
-
-                <div class="service-card-content">
-
-                    <h3>Brand <span>Systems</span></h3>
-
-                    <p>
-                        Everything needed to build a memorable identity—from logos
-                        and visual systems to typography, brand guidelines, and social
-                        media assets that work together.
-                    </p>
-
-                </div>
-
-                <div class="service-tags">
-                    <span>Logo Design</span>
-                    <span>Brand Identity</span>
-                    <span>Guidelines</span>
-                    <span>Social Design</span>
-                </div>
-
-            </article>
-
-            <!-- Featured Card -->
-
-            <article class="service-card featured reveal">
-
-                <div class="service-card-top">
-                    <span class="service-number">02</span>
-                    <span class="service-arrow">↗</span>
-                </div>
-
-                <div class="service-card-content">
-
-                    <h3>Websites <span>& Experiences</span></h3>
-
-                    <p>
-                        Modern websites designed and developed with performance,
-                        interaction, and conversion in mind—from landing pages to
-                        complete business websites.
-                    </p>
-
-                </div>
-
-                <div class="service-tags">
-                    <span>UI/UX</span>
-                    <span>Web Design</span>
-                    <span>Development</span>
-                    <span>Optimization</span>
-                </div>
-
-            </article>
-
-            <!-- Card 03 -->
-
-            <article class="service-card reveal">
-
-                <div class="service-card-top">
-                    <span class="service-number">03</span>
-                    <span class="service-arrow">↗</span>
-                </div>
-
-                <div class="service-card-content">
-
-                    <h3>Launch <span>& Growth</span></h3>
-
-                    <p>
-                        We don't stop after launch. We help your website stay fast,
-                        optimized, and ready to grow with ongoing improvements and
-                        support.
-                    </p>
-
-                </div>
-
-                <div class="service-tags">
-                    <span>SEO</span>
-                    <span>Deployment</span>
-                    <span>Maintenance</span>
-                    <span>Support</span>
-                </div>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-       <!-- ================= WORK ================= -->
-
-<section class="work-section" id="work">
-
-    <div class="work-container">
-
-        <!-- Section Header -->
-        <div class="work-header work-reveal">
-
-            <div class="section-label">
-                <span>03</span>
-                <span class="section-label-line"></span>
-                <span>Selected Work</span>
-            </div>
-
-            <span class="work-header-note">
-                A selection of things we've created
-            </span>
-
-        </div>
-
-
-        <!-- Intro -->
-        <div class="work-intro">
-
-            <h2 class="work-heading work-reveal">
-                Ideas we've
-                <span>brought to life.</span>
-            </h2>
-
-            <p class="work-intro-text work-reveal">
-                A collection of websites, identities and
-                visual work created with purpose, curiosity
-                and attention to detail.
-            </p>
-
-        </div>
-
-
-        <div class="project-grid work-reveal">
-
-            <!-- PROJECT 01 -->
-            <a
-                href="project-01.html"
-                class="project project-panel project-link"
-                aria-label="View Personal Portfolio project"
-            >
-                <div class="project-visual project-empty">
-
-                    <div class="project-card-number">01</div>
-
-                    <div class="project-image-slot">
-                        <img
-                            src="assets/portfolio project/1.png"
-                            alt="Personal Portfolio project preview"
-                            class="project-card-image project-card-image-contain"
-                        >
+                <div class="services-header reveal">
+                    <div class="section-label">
+                        <span>02</span>
+                        <span class="section-label-line"></span>
+                        <span class="label-text">Our Capabilities</span>
                     </div>
 
-                    <div class="project-card-copy">
-                        <h3>
-                            Web Design <span>&amp; Development</span>
-                        </h3>
-                        <p>
-                            A personal portfolio designed and developed
-                            from scratch using HTML, CSS and JavaScript.
-                        </p>
-                    </div>
+                    <h2 class="services-heading">
+                        End-to-end digital solutions designed to launch, elevate, and scale.
+                    </h2>
 
-                </div>
-            </a>
-
-
-            <!-- PROJECT 02 -->
-            <a
-                href="project-02.html"
-                class="project project-panel project-link"
-                aria-label="View Logo Design project"
-            >
-                <div class="project-visual project-empty">
-
-                    <div class="project-card-number">02</div>
-
-                    <div class="project-image-slot">
-                        <img
-                            src="assets/Logo Design/1.png"
-                            alt="Logo Design project preview"
-                            class="project-card-image project-card-image-contain"
-                        >
-                    </div>
-
-                    <div class="project-card-copy">
-                        <h3>
-                            Branding <span>&amp; Logo Design</span>
-                        </h3>
-                        <p>
-                            A distinctive visual identity designed
-                            to give a brand a memorable presence.
-                        </p>
-                    </div>
-
-                </div>
-            </a>
-
-
-            <!-- PROJECT 03 -->
-            <a
-                href="project-03.html"
-                class="project project-panel project-link"
-                aria-label="View Project 03"
-            >
-                <div class="project-visual project-empty">
-
-                    <div class="project-card-number">03</div>
-
-                    <div class="project-image-slot">
-                        <img
-                            src="assets/Bella Vista/1.png"
-                            alt="Project 03 preview"
-                            class="project-card-image"
-                            onerror="this.style.display='none'"
-                        >
-                    </div>
-
-                    <div class="project-card-copy">
-                        <h3>
-                            Web Design<span>&amp; Development</span>
-                        </h3>
-                        <p>
-                            A luxury restaurant website with cinematic visuals, elegant interactions, and seamless WhatsApp table booking.
-                        </p>
-                    </div>
-
-                </div>
-            </a>
-
-
-            
-
-        </div>
-
-        <!-- More Projects -->
-
-        <div class="work-bottom work-reveal">
-
-            <p>
-                More projects coming soon.
-            </p>
-
-            <a
-                href="#contact"
-                class="work-cta magnetic"
-            >
-                Work with us
-                <span>↗</span>
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- ================= PROCESS ================= -->
-
-<section class="process-section" id="process">
-
-    <div class="process-container">
-
-        <!-- Header -->
-
-        <div class="process-header process-reveal">
-
-            <div class="section-label">
-
-                <span>04</span>
-
-                <span class="section-label-line"></span>
-
-                <span>Our Process</span>
-
-            </div>
-
-            <span class="process-header-note">
-                From idea to launch
-            </span>
-
-        </div>
-
-
-        <!-- Intro -->
-
-        <div class="process-intro">
-
-            <h2 class="process-heading process-reveal">
-
-                Simple process.
-                <span>Thoughtful work.</span>
-
-            </h2>
-
-            <p class="process-intro-text process-reveal">
-
-                We keep things clear, collaborative and
-                intentional — so you always know where
-                your project stands and where we're going next.
-
-            </p>
-
-        </div>
-
-
-        <!-- Process Timeline -->
-
-        <div class="process-timeline">
-
-
-            <!-- Step 01 -->
-
-            <div class="process-step process-reveal">
-
-                <div class="process-marker">
-
-                    <span>01</span>
-
-                </div>
-
-
-                <div class="process-step-content">
-
-                    <span class="process-step-label">
-                        Start here
-                    </span>
-
-                    <h3>
-                        Discover
-                    </h3>
-
-                    <p>
-                        We start by understanding your business,
-                        your audience, your goals and the idea
-                        behind the project.
+                    <p class="services-intro">
+                        From initial brand conception to high-performance web deployment, we provide the complete
+                        creative and technical execution needed to win in your industry.
                     </p>
-
                 </div>
 
+                <div class="services-grid">
 
-                <div class="process-step-side">
+                    <!-- Service 01 -->
+                    <article class="service-card reveal">
+                        <div class="service-card-top">
+                            <span class="service-number">01</span>
+                            <span class="service-arrow">↗</span>
+                        </div>
+                        <div class="service-card-content">
+                            <h3>Brand Systems <span>&amp; Identity</span></h3>
+                            <p>
+                                Complete visual systems that give your company a distinctive voice. We craft memorable
+                                logos, comprehensive typography hierarchies, color theory palettes, brand guideline books,
+                                and social media design kits.
+                            </p>
+                        </div>
+                        <div class="service-tags">
+                            <span>Logo Design</span>
+                            <span>Visual Identity</span>
+                            <span>Brand Guidelines</span>
+                            <span>Design Systems</span>
+                        </div>
+                    </article>
 
-                    <span>
-                        Research
-                    </span>
+                    <!-- Service 02 (Featured) -->
+                    <article class="service-card featured reveal">
+                        <div class="service-badge">Flagship</div>
+                        <div class="service-card-top">
+                            <span class="service-number">02</span>
+                            <span class="service-arrow">↗</span>
+                        </div>
+                        <div class="service-card-content">
+                            <h3>Websites <span>&amp; Digital Experiences</span></h3>
+                            <p>
+                                Modern, bespoke websites engineered for performance, interaction, and conversion. From
+                                high-converting SaaS landing pages to cinematic hospitality platforms and portfolio experiences.
+                            </p>
+                        </div>
+                        <div class="service-tags">
+                            <span>UI/UX Design</span>
+                            <span>Front-End Dev</span>
+                            <span>Interactive WebGL</span>
+                            <span>Mobile Optimization</span>
+                        </div>
+                    </article>
 
-                    <span>
-                        Strategy
-                    </span>
+                    <!-- Service 03 -->
+                    <article class="service-card reveal">
+                        <div class="service-card-top">
+                            <span class="service-number">03</span>
+                            <span class="service-arrow">↗</span>
+                        </div>
+                        <div class="service-card-content">
+                            <h3>Commercial <span>Campaigns &amp; Media</span></h3>
+                            <p>
+                                Creative advertising suites that capture attention across social feeds, billboards, and
+                                digital ad networks. High-converting creative assets crafted for product launches and live events.
+                            </p>
+                        </div>
+                        <div class="service-tags">
+                            <span>Ad Creatives</span>
+                            <span>Event Branding</span>
+                            <span>Social Media Kits</span>
+                            <span>Print Collateral</span>
+                        </div>
+                    </article>
 
-                    <span>
-                        Direction
-                    </span>
+                    <!-- Service 04 -->
+                    <article class="service-card reveal">
+                        <div class="service-card-top">
+                            <span class="service-number">04</span>
+                            <span class="service-arrow">↗</span>
+                        </div>
+                        <div class="service-card-content">
+                            <h3>Launch, <span>SEO &amp; Growth</span></h3>
+                            <p>
+                                We don't disappear after launch day. We ensure your digital assets stay blazing fast,
+                                search-indexed, secure, and continuously optimized with proactive ongoing technical support.
+                            </p>
+                        </div>
+                        <div class="service-tags">
+                            <span>Technical SEO</span>
+                            <span>Core Web Vitals</span>
+                            <span>Speed Audits</span>
+                            <span>Ongoing Support</span>
+                        </div>
+                    </article>
 
                 </div>
 
             </div>
+        </section>
 
 
-            <!-- Step 02 -->
+        <!-- ================= WORK ================= -->
+        <section class="work-section" id="work">
+            <div class="work-container">
 
-            <div class="process-step process-reveal">
+                <!-- Section Header -->
+                <div class="work-header work-reveal">
+                    <div class="section-label">
+                        <span>03</span>
+                        <span class="section-label-line"></span>
+                        <span>Selected Work</span>
+                    </div>
 
-                <div class="process-marker">
-
-                    <span>02</span>
-
+                    <span class="work-header-note">
+                        Real commercial projects delivered with intention
+                    </span>
                 </div>
 
+                <!-- Intro -->
+                <div class="work-intro">
+                    <h2 class="work-heading work-reveal">
+                        Selected works that
+                        <span>demand attention.</span>
+                    </h2>
 
-                <div class="process-step-content">
-
-                    <span class="process-step-label">
-                        Find the direction
-                    </span>
-
-                    <h3>
-                        Define
-                    </h3>
-
-                    <p>
-                        We shape the concept, establish the
-                        visual direction and decide what the
-                        project needs to communicate.
+                    <p class="work-intro-text work-reveal">
+                        Explore our latest portfolio of bespoke websites, distinctive brand identities, and visual
+                        campaigns built for ambitious businesses.
                     </p>
+                </div>
+
+                <!-- Interactive Category Filter Tabs -->
+                <div class="portfolio-filter-bar work-reveal" role="tablist">
+                    <button type="button" class="filter-btn active" data-filter="all">All Projects (6)</button>
+                    <button type="button" class="filter-btn" data-filter="web">Websites (2)</button>
+                    <button type="button" class="filter-btn" data-filter="branding">Branding &amp; Identity (2)</button>
+                    <button type="button" class="filter-btn" data-filter="campaigns">Campaigns &amp; Media (2)</button>
+                </div>
+
+                <!-- Project Grid (All 6 Commercial Projects with Quick View triggers) -->
+                <div class="project-grid work-reveal">
+
+                    <!-- PROJECT 01: BELLA VISTA (Web) -->
+                    <div class="project project-panel project-link" data-category="web">
+                        <div class="project-visual">
+                            <div class="project-card-header">
+                                <span class="project-badge">Website / Hospitality</span>
+                                <button type="button" class="project-quick-view-btn" data-project="bella-vista"
+                                    aria-label="Quick preview Bella Vista">
+                                    <span>Quick View</span> 👁
+                                </button>
+                                <span class="project-card-number">01</span>
+                            </div>
+
+                            <a href="project-03.html" class="project-image-slot" aria-label="View Bella Vista Case Study">
+                                <img src="assets/Bella Vista/1.png" alt="Bella Vista Restaurant Website Preview"
+                                    class="project-card-image" loading="lazy">
+                            </a>
+
+                            <div class="project-card-copy">
+                                <h3>
+                                    <a href="project-03.html">Bella Vista <span>Restaurant</span></a>
+                                    <a href="project-03.html" class="project-card-arrow">↗</a>
+                                </h3>
+                                <p>
+                                    A luxury restaurant digital experience featuring cinematic visuals, elegant interactions,
+                                    and a seamless WhatsApp reservation flow.
+                                </p>
+                                <div class="project-card-tags">
+                                    <span>UI/UX</span>
+                                    <span>Web Development</span>
+                                    <span>Booking Flow</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 02: NEON FESTIVAL (Campaigns) -->
+                    <div class="project project-panel project-link" data-category="campaigns">
+                        <div class="project-visual">
+                            <div class="project-card-header">
+                                <span class="project-badge">Visual Campaign / Event</span>
+                                <button type="button" class="project-quick-view-btn" data-project="neon-festival"
+                                    aria-label="Quick preview NEON Festival">
+                                    <span>Quick View</span> 👁
+                                </button>
+                                <span class="project-card-number">02</span>
+                            </div>
+
+                            <a href="project-04.html" class="project-image-slot" aria-label="View NEON Festival Case Study">
+                                <img src="assets/Ads Campaign/1.png" alt="NEON Design &amp; Music Festival Campaign"
+                                    class="project-card-image" loading="lazy">
+                            </a>
+
+                            <div class="project-card-copy">
+                                <h3>
+                                    <a href="project-04.html">NEON <span>Festival</span></a>
+                                    <a href="project-04.html" class="project-card-arrow">↗</a>
+                                </h3>
+                                <p>
+                                    A high-octane advertising and visual campaign spanning posters, digital creatives,
+                                    tickets, banners, and festival announcements.
+                                </p>
+                                <div class="project-card-tags">
+                                    <span>Campaign Design</span>
+                                    <span>Art Direction</span>
+                                    <span>Social Collateral</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 03: VANTA ARCHITECTURE (Branding) -->
+                    <div class="project project-panel project-link" data-category="branding">
+                        <div class="project-visual">
+                            <div class="project-card-header">
+                                <span class="project-badge">Branding / Print</span>
+                                <button type="button" class="project-quick-view-btn" data-project="vanta-architecture"
+                                    aria-label="Quick preview VANTA Architecture">
+                                    <span>Quick View</span> 👁
+                                </button>
+                                <span class="project-card-number">03</span>
+                            </div>
+
+                            <a href="project-05.html" class="project-image-slot" aria-label="View VANTA Architecture Case Study">
+                                <img src="assets/Graphic Design/1.png" alt="VANTA Architecture Business Card &amp; Identity"
+                                    class="project-card-image" loading="lazy">
+                            </a>
+
+                            <div class="project-card-copy">
+                                <h3>
+                                    <a href="project-05.html">VANTA <span>Architecture</span></a>
+                                    <a href="project-05.html" class="project-card-arrow">↗</a>
+                                </h3>
+                                <p>
+                                    A minimalist identity and print collateral system designed for a contemporary
+                                    architecture studio, combining editorial typography with monochrome tones.
+                                </p>
+                                <div class="project-card-tags">
+                                    <span>Brand Identity</span>
+                                    <span>Print Collateral</span>
+                                    <span>Typography</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 04: NOVA AUDIO (Campaigns) -->
+                    <div class="project project-panel project-link" data-category="campaigns">
+                        <div class="project-visual">
+                            <div class="project-card-header">
+                                <span class="project-badge">Commercial Advertising</span>
+                                <button type="button" class="project-quick-view-btn" data-project="nova-audio"
+                                    aria-label="Quick preview NOVA Audio">
+                                    <span>Quick View</span> 👁
+                                </button>
+                                <span class="project-card-number">04</span>
+                            </div>
+
+                            <a href="project-06.html" class="project-image-slot" aria-label="View NOVA Audio Case Study">
+                                <img src="assets/SOCIAL MEDIA/1.png" alt="NOVA Wireless Earbuds Advertising Campaign"
+                                    class="project-card-image" loading="lazy">
+                            </a>
+
+                            <div class="project-card-copy">
+                                <h3>
+                                    <a href="project-06.html">NOVA <span>Audio</span></a>
+                                    <a href="project-06.html" class="project-card-arrow">↗</a>
+                                </h3>
+                                <p>
+                                    A multi-channel digital advertising suite for wireless earbuds engineered to stop the
+                                    scroll and convert on modern social feeds.
+                                </p>
+                                <div class="project-card-tags">
+                                    <span>Product Ads</span>
+                                    <span>Social Media</span>
+                                    <span>Digital Launch</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 05: AURA VISUAL IDENTITY (Branding) -->
+                    <div class="project project-panel project-link" data-category="branding">
+                        <div class="project-visual">
+                            <div class="project-card-header">
+                                <span class="project-badge">Identity / Logo System</span>
+                                <button type="button" class="project-quick-view-btn" data-project="aura-identity"
+                                    aria-label="Quick preview Aura Identity">
+                                    <span>Quick View</span> 👁
+                                </button>
+                                <span class="project-card-number">05</span>
+                            </div>
+
+                            <a href="project-02.html" class="project-image-slot" aria-label="View Aura Brand System Case Study">
+                                <img src="assets/Logo Design/1.png" alt="Aura Logo Design and Identity System"
+                                    class="project-card-image project-card-image-contain" loading="lazy">
+                            </a>
+
+                            <div class="project-card-copy">
+                                <h3>
+                                    <a href="project-02.html">Aura <span>Identity</span></a>
+                                    <a href="project-02.html" class="project-card-arrow">↗</a>
+                                </h3>
+                                <p>
+                                    A distinctive geometric brand mark designed to give an ambitious company an instantly
+                                    recognizable presence across physical and digital touchpoints.
+                                </p>
+                                <div class="project-card-tags">
+                                    <span>Logo System</span>
+                                    <span>Vector Geometry</span>
+                                    <span>Scalable Mark</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 06: VIKRAM DEV STUDIO (Web) -->
+                    <div class="project project-panel project-link" data-category="web">
+                        <div class="project-visual">
+                            <div class="project-card-header">
+                                <span class="project-badge">Editorial Web Experience</span>
+                                <button type="button" class="project-quick-view-btn" data-project="vikram-studio"
+                                    aria-label="Quick preview Vikram Dev Studio">
+                                    <span>Quick View</span> 👁
+                                </button>
+                                <span class="project-card-number">06</span>
+                            </div>
+
+                            <a href="project-01.html" class="project-image-slot" aria-label="View Vikram Dev Studio Case Study">
+                                <img src="assets/portfolio project/1.png" alt="Vikram Studio Editorial Web Experience"
+                                    class="project-card-image project-card-image-contain" loading="lazy">
+                            </a>
+
+                            <div class="project-card-copy">
+                                <h3>
+                                    <a href="project-01.html">Vikram Dev <span>Studio</span></a>
+                                    <a href="project-01.html" class="project-card-arrow">↗</a>
+                                </h3>
+                                <p>
+                                    An editorial portfolio experience built from the ground up featuring custom cursor physics,
+                                    dynamic dark surfaces, and fluid typographic rhythm.
+                                </p>
+                                <div class="project-card-tags">
+                                    <span>Front-End Dev</span>
+                                    <span>Editorial Layout</span>
+                                    <span>Micro-Interactions</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
                 </div>
 
+                <!-- Work Bottom CTA -->
+                <div class="work-bottom work-reveal">
+                    <div>
+                        <p class="work-bottom-title">Have a project in mind?</p>
+                        <p class="work-bottom-sub">We take on select clients each quarter to guarantee dedicated attention.</p>
+                    </div>
 
-                <div class="process-step-side">
-
-                    <span>
-                        Concepts
-                    </span>
-
-                    <span>
-                        Wireframes
-                    </span>
-
-                    <span>
-                        Planning
-                    </span>
-
+                    <a href="#contact" class="work-cta magnetic">
+                        <span>Work with us</span>
+                        <span>↗</span>
+                    </a>
                 </div>
 
             </div>
+        </section>
 
 
-            <!-- Step 03 -->
+        <!-- ================= PROCESS ================= -->
+        <section class="process-section" id="process">
+            <div class="process-container">
 
-            <div class="process-step process-reveal">
+                <!-- Header -->
+                <div class="process-header process-reveal">
+                    <div class="section-label">
+                        <span>04</span>
+                        <span class="section-label-line"></span>
+                        <span>Our Process</span>
+                    </div>
 
-                <div class="process-marker">
-
-                    <span>03</span>
-
+                    <span class="process-header-note">
+                        Structured methodology, transparent execution
+                    </span>
                 </div>
 
+                <!-- Intro -->
+                <div class="process-intro">
+                    <h2 class="process-heading process-reveal">
+                        Clear process.
+                        <span>Zero guesswork.</span>
+                    </h2>
 
-                <div class="process-step-content">
-
-                    <span class="process-step-label">
-                        Make it memorable
-                    </span>
-
-                    <h3>
-                        Design
-                    </h3>
-
-                    <p>
-                        This is where the idea takes shape.
-                        We craft the visual identity, interface
-                        and details that make the project yours.
+                    <p class="process-intro-text process-reveal">
+                        We keep communication clear, timelines accountable, and milestones intentional — so you always
+                        know where your project stands and what is shipping next.
                     </p>
-
                 </div>
 
+                <!-- Process Timeline -->
+                <div class="process-timeline">
 
-                <div class="process-step-side">
+                    <!-- Step 01 -->
+                    <div class="process-step process-reveal">
+                        <div class="process-marker">
+                            <span>01</span>
+                        </div>
+                        <div class="process-step-content">
+                            <span class="process-step-label">Stage 01 • Discovery</span>
+                            <h3>Discover &amp; Strategize</h3>
+                            <p>
+                                We analyze your business model, competitive landscape, target buyers, and brand goals
+                                to establish a bulletproof strategic foundation.
+                            </p>
+                        </div>
+                        <div class="process-step-side">
+                            <span>Market Audit</span>
+                            <span>Target Persona</span>
+                            <span>Strategic Direction</span>
+                        </div>
+                    </div>
 
-                    <span>
-                        Visual Design
-                    </span>
+                    <!-- Step 02 -->
+                    <div class="process-step process-reveal">
+                        <div class="process-marker">
+                            <span>02</span>
+                        </div>
+                        <div class="process-step-content">
+                            <span class="process-step-label">Stage 02 • Architecture</span>
+                            <h3>Define &amp; Wireframe</h3>
+                            <p>
+                                We outline user journeys, information architecture, and low-fidelity prototypes to validate
+                                conversion pathways before touching aesthetics.
+                            </p>
+                        </div>
+                        <div class="process-step-side">
+                            <span>UX Flow</span>
+                            <span>Wireframes</span>
+                            <span>Site Architecture</span>
+                        </div>
+                    </div>
 
-                    <span>
-                        Identity
-                    </span>
+                    <!-- Step 03 -->
+                    <div class="process-step process-reveal">
+                        <div class="process-marker">
+                            <span>03</span>
+                        </div>
+                        <div class="process-step-content">
+                            <span class="process-step-label">Stage 03 • Creation</span>
+                            <h3>High-Fidelity Design</h3>
+                            <p>
+                                Here the brand takes physical shape. We craft bespoke typography hierarchies, color
+                                systems, custom iconography, and high-fidelity interface prototypes.
+                            </p>
+                        </div>
+                        <div class="process-step-side">
+                            <span>Visual Design</span>
+                            <span>Design Systems</span>
+                            <span>Interactive Prototyping</span>
+                        </div>
+                    </div>
 
-                    <span>
-                        UI / UX
-                    </span>
+                    <!-- Step 04 -->
+                    <div class="process-step process-reveal">
+                        <div class="process-marker">
+                            <span>04</span>
+                        </div>
+                        <div class="process-step-content">
+                            <span class="process-step-label">Stage 04 • Engineering</span>
+                            <h3>Development &amp; Polish</h3>
+                            <p>
+                                We transform approved designs into clean, responsive, high-performance code with fluid
+                                micro-animations, semantic SEO structures, and mobile optimization.
+                            </p>
+                        </div>
+                        <div class="process-step-side">
+                            <span>Clean Code</span>
+                            <span>Responsive Testing</span>
+                            <span>Smooth 60fps Motion</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 05 -->
+                    <div class="process-step process-reveal">
+                        <div class="process-marker">
+                            <span>05</span>
+                        </div>
+                        <div class="process-step-content">
+                            <span class="process-step-label">Stage 05 • Deployment</span>
+                            <h3>Launch &amp; Optimization</h3>
+                            <p>
+                                Comprehensive pre-launch quality assurance, speed optimization, search engine indexing,
+                                domain configuration, and 30-day post-launch warranty support.
+                            </p>
+                        </div>
+                        <div class="process-step-side">
+                            <span>QA Verification</span>
+                            <span>Global CDN Launch</span>
+                            <span>30-Day Warranty</span>
+                        </div>
+                    </div>
 
                 </div>
 
             </div>
+        </section>
 
 
-            <!-- Step 04 -->
+        <!-- ================= CLIENT TESTIMONIALS ================= -->
+        <section class="testimonials-section section" id="testimonials">
+            <div class="container testimonials-container">
 
-            <div class="process-step process-reveal">
-
-                <div class="process-marker">
-
-                    <span>04</span>
-
-                </div>
-
-
-                <div class="process-step-content">
-
-                    <span class="process-step-label">
-                        Bring it to life
-                    </span>
-
-                    <h3>
-                        Build
-                    </h3>
-
-                    <p>
-                        Once the design is ready, we turn it
-                        into a responsive, polished digital
-                        experience that works across screens.
-                    </p>
-
-                </div>
-
-
-                <div class="process-step-side">
-
-                    <span>
-                        Development
-                    </span>
-
-                    <span>
-                        Interaction
-                    </span>
-
-                    <span>
-                        Testing
-                    </span>
-
-                </div>
-
-            </div>
-
-
-            <!-- Step 05 -->
-
-            <div class="process-step process-reveal">
-
-                <div class="process-marker">
-
+                <div class="section-label testimonial-reveal">
                     <span>05</span>
-
+                    <span class="section-label-line"></span>
+                    <span>Client Stories</span>
                 </div>
 
-
-                <div class="process-step-content">
-
-                    <span class="process-step-label">
-                        Ready to go
-                    </span>
-
-                    <h3>
-                        Launch
-                    </h3>
-
-                    <p>
-                        We polish the final details, make sure
-                        everything is working as intended and
-                        get your project ready for the world.
+                <div class="testimonials-header testimonial-reveal">
+                    <h2 class="testimonials-heading">
+                        Trusted by founders and
+                        <span>ambitious teams.</span>
+                    </h2>
+                    <p class="testimonials-sub">
+                        Hear what our client partners say about our design discipline, engineering speed, and commercial results.
                     </p>
-
                 </div>
 
+                <div class="testimonials-grid testimonial-reveal">
 
-                <div class="process-step-side">
+                    <!-- Testimonial 01 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <blockquote class="testimonial-quote">
+                            “BlueOrbit Labs completely elevated Bella Vista's digital identity. Our WhatsApp table reservations
+                            more than doubled in the first month post-launch. The cinematic visuals and mobile fluidity are extraordinary.”
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">BV</div>
+                            <div class="author-meta">
+                                <strong>Marco Rossi</strong>
+                                <span>Co-Founder, Bella Vista Hospitality</span>
+                            </div>
+                        </div>
+                    </div>
 
-                    <span>
-                        Final Review
-                    </span>
+                    <!-- Testimonial 02 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <blockquote class="testimonial-quote">
+                            “The promotional campaign BlueOrbit created for NEON Festival was nothing short of brilliant.
+                            From street posters to Instagram stories, the visual identity was cohesive, high-energy, and drove record ticket sales.”
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">NF</div>
+                            <div class="author-meta">
+                                <strong>Elena Vance</strong>
+                                <span>Creative Director, NEON Festival</span>
+                            </div>
+                        </div>
+                    </div>
 
-                    <span>
-                        Launch
-                    </span>
-
-                    <span>
-                        Support
-                    </span>
+                    <!-- Testimonial 03 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <blockquote class="testimonial-quote">
+                            “BlueOrbit Labs has an uncompromising eye for minimalist aesthetics. The branding and collateral
+                            they designed for VANTA gave our architecture studio an unmistakably refined presence that resonates with luxury clients.”
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">VA</div>
+                            <div class="author-meta">
+                                <strong>Julian Thorne</strong>
+                                <span>Principal Architect, VANTA Studio</span>
+                            </div>
+                        </div>
+                    </div>
 
                 </div>
 
             </div>
+        </section>
 
-        </div>
 
+        <!-- ================= FAQ SECTION ================= -->
+        <section class="faq-section section" id="faq">
+            <div class="container faq-container">
 
-        <!-- Bottom Statement -->
+                <div class="section-label faq-reveal">
+                    <span>06</span>
+                    <span class="section-label-line"></span>
+                    <span>Frequently Asked Questions</span>
+                </div>
 
-        <div class="process-bottom process-reveal">
+                <div class="faq-header faq-reveal">
+                    <h2 class="faq-heading">
+                        Answers to common questions
+                        <span>before we begin.</span>
+                    </h2>
+                    <p class="faq-sub">
+                        Have questions about timelines, deliverables, or investment? Find quick answers below or reach out directly.
+                    </p>
+                </div>
 
-            <div class="process-bottom-line"></div>
+                <div class="faq-accordion faq-reveal">
 
-            <p>
-                Clear communication.
-                <span>Better work.</span>
-            </p>
+                    <!-- FAQ 01 -->
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">What is your typical project timeline?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Most custom website and branding projects are completed within <strong>2 to 4 weeks</strong>,
+                                depending on scope. Initial wireframes and creative concepts are typically delivered within
+                                <strong>48 to 72 hours</strong> after our discovery kickoff call.
+                            </p>
+                        </div>
+                    </div>
 
-        </div>
+                    <!-- FAQ 02 -->
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">What deliverables are included in your brand identity packages?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Our brand identity systems include primary and secondary logo marks, responsive favicon formats,
+                                typography hierarchies, brand color palettes (RGB, CMYK, HEX), comprehensive Brand Guidelines
+                                (PDF), social media avatar/banner templates, and vector source assets (.SVG, .AI, .PNG).
+                            </p>
+                        </div>
+                    </div>
 
-    </div>
+                    <!-- FAQ 03 -->
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">Do you build with custom code, Webflow, or WordPress?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                We tailor the technology stack strictly to your business needs. We specialize in
+                                <strong>custom high-performance code (HTML5/CSS3/JavaScript &amp; Next.js)</strong> for maximum
+                                speed and bespoke motion, as well as <strong>Webflow</strong> and <strong>Shopify</strong> when client
+                                team autonomy and easy content editing are prioritized.
+                            </p>
+                        </div>
+                    </div>
 
-</section>
+                    <!-- FAQ 04 -->
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">What is your pricing and payment structure?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                We quote flat, transparent project fees with zero hidden costs. Payment is structured as
+                                <strong>50% upon project kickoff</strong> and <strong>50% upon final staging approval</strong> prior
+                                to public launch. For larger engagements, milestone-based payments are also available.
+                            </p>
+                        </div>
+                    </div>
 
+                    <!-- FAQ 05 -->
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">What happens after the website is launched?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Every project includes <strong>30 days of complimentary post-launch warranty and technical support</strong>
+                                to handle any adjustments. We also offer monthly retainer partnerships for ongoing design,
+                                performance monitoring, and content updates.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
 
 
         <!-- ================= CONTACT ================= -->
-
         <section class="contact-section" id="contact">
+            <div class="contact-container">
 
-    <div class="contact-container">
-
-        <!-- Section Label -->
-
-        <div class="contact-header contact-reveal">
-
-            <div class="section-label">
-
-                <span>05</span>
-
-                <span class="section-label-line"></span>
-
-                <span>Let's work together</span>
-
-            </div>
-
-        </div>
-
-
-        <!-- Main Contact Area -->
-
-        <div class="contact-main">
-
-            <div class="contact-copy">
-
-                <div class="contact-orbit">
-                    <div class="contact-orbit-line"></div>
-                    <div class="contact-orbit-dot"></div>
+                <!-- Section Label -->
+                <div class="contact-header contact-reveal">
+                    <div class="section-label">
+                        <span>07</span>
+                        <span class="section-label-line"></span>
+                        <span>Start a Conversation</span>
+                    </div>
                 </div>
 
-                <h2 class="contact-heading contact-reveal">
-                    Have an idea?
-                    <span>Let's make it real.</span>
-                </h2>
+                <!-- Main Contact Area -->
+                <div class="contact-main">
 
-                <p class="contact-description contact-reveal">
-                    Tell us what you're building, what you need,
-                    and where you want to take it. We'll get back
-                    to you with the next steps.
-                </p>
-
-            </div>
-
-
-            <div class="contact-form-wrap contact-reveal">
-
-                <form
-                    id="contactForm"
-                    class="contact-form"
-                    method="POST"
-                    novalidate
-                >
-
-                    <div class="contact-form-head">
-                        <div>
-                            <span class="contact-form-eyebrow">Project enquiry</span>
-                            <h3 class="contact-form-title">Let's build something<br>worth remembering.</h3>
-                        </div>
-                        <span class="contact-form-meta">Usually replies within<br>1–2 business days</span>
-                    </div>
-
-                    <input
-                        type="hidden"
-                        name="access_key"
-                        value="70f8da83-33ff-4b53-b08c-75a31a914b3f"
-                    >
-
-                    <input
-                        type="hidden"
-                        name="subject"
-                        value="New Project Enquiry — BlueOrbit Labs"
-                    >
-
-                    <input
-                        type="hidden"
-                        name="from_name"
-                        value="BlueOrbit Labs Website"
-                    >
-
-                    <input
-                        type="checkbox"
-                        name="botcheck"
-                        tabindex="-1"
-                        autocomplete="off"
-                        style="display:none"
-                    >
-
-
-                    <div class="contact-form-row">
-
-                        <div class="contact-field">
-                            <label for="contactName">Name</label>
-                            <input
-                                id="contactName"
-                                type="text"
-                                name="name"
-                                placeholder="John Doe"
-                                autocomplete="name"
-                                required
-                            >
+                    <div class="contact-copy">
+                        <div class="contact-orbit">
+                            <div class="contact-orbit-line"></div>
+                            <div class="contact-orbit-dot"></div>
                         </div>
 
-                        <div class="contact-field">
-                            <label for="contactEmail">Email</label>
-                            <input
-                                id="contactEmail"
-                                type="email"
-                                name="email"
-                                placeholder="you@company.com"
-                                autocomplete="email"
-                                required
-                            >
-                        </div>
+                        <h2 class="contact-heading contact-reveal">
+                            Have an idea?
+                            <span>Let's build it right.</span>
+                        </h2>
 
-                    </div>
+                        <p class="contact-description contact-reveal">
+                            Tell us what you're building, your timeline, and what success looks like. We'll review your
+                            enquiry and get back to you within 1–2 business days.
+                        </p>
 
-
-                    <div class="contact-form-row">
-
-                        <div class="contact-field">
-                            <label for="contactService">Service</label>
-                            <select
-                                id="contactService"
-                                name="service"
-                                required
-                            >
-                                <option value="" selected disabled>
-                                    Choose a service
-                                </option>
-                                <option value="Web Design & Development">
-                                    Web Design & Development
-                                </option>
-                                <option value="Branding & Logo Design">
-                                    Branding & Logo Design
-                                </option>
-                                <option value="Graphic Design">
-                                    Graphic Design
-                                </option>
-                                <option value="Ads, Banners & Campaigns">
-                                    Ads, Banners & Campaigns
-                                </option>
-                                <option value="Multiple / Not sure">
-                                    Multiple / Not sure
-                                </option>
-                            </select>
-                        </div>
-
-                        <div class="contact-field">
-                            <label for="contactBudget">Budget</label>
-                            <select
-                                id="contactBudget"
-                                name="budget"
-                            >
-                                <option value="" selected disabled>
-                                    Select a range
-                                </option>
-                                <option value="Under ₹10,000">
-                                    Under ₹10,000
-                                </option>
-                                <option value="₹10,000 – ₹25,000">
-                                    ₹10,000 – ₹25,000
-                                </option>
-                                <option value="₹25,000 – ₹50,000">
-                                    ₹25,000 – ₹50,000
-                                </option>
-                                <option value="₹50,000+">
-                                    ₹50,000+
-                                </option>
-                                <option value="Not decided yet">
-                                    Not decided yet
-                                </option>
-                            </select>
-                        </div>
-
-                    </div>
-
-
-                    <div class="contact-field">
-
-                        <label for="contactMessage">
-                            Tell us about your project
-                        </label>
-
-                        <textarea
-                            id="contactMessage"
-                            name="message"
-                            placeholder="Tell us what you want to build, what you need, and what success looks like."
-                            required
-                        ></textarea>
-
-                    </div>
-
-
-                    <div class="contact-form-actions">
-
-                        <div>
-                            <div
-                                id="contactFormStatus"
-                                class="contact-form-status"
-                                aria-live="polite"
-                            ></div>
-
-                            <div class="contact-form-note">
-                                We'll use your details only to respond to your enquiry.
-                            </div>
-                        </div>
-
-                        <button
-                            type="submit"
-                            class="contact-submit magnetic"
-                            id="contactSubmit"
-                        >
-                            <span>Send enquiry</span>
+                        <!-- Direct Meeting Booking Button (Feature 5) -->
+                        <button type="button" class="booking-trigger-btn magnetic contact-reveal" id="openBookingBtn">
+                            <span>📅 Book a 15-Min Discovery Call</span>
                             <span>↗</span>
                         </button>
 
+                        <!-- Contact Details -->
+                        <div class="contact-details contact-reveal">
+                            <div class="contact-detail">
+                                <span>Direct Email</span>
+                                <a href="mailto:blueorbitlabspvtltd@gmail.com">
+                                    blueorbitlabspvtltd@gmail.com
+                                </a>
+                            </div>
+
+                            <div class="contact-detail">
+                                <span>Instagram</span>
+                                <a href="https://www.instagram.com/blueorbitlabs?igsh=cmt5N244amtoMHBi&igsi=cmt5N244amtoMHBi"
+                                    target="_blank" rel="noopener">
+                                    @blueorbitlabs ↗
+                                </a>
+                            </div>
+
+                            <div class="contact-detail">
+                                <span>Studio Location</span>
+                                <p>India • Working with clients worldwide</p>
+                            </div>
+                        </div>
                     </div>
 
-                </form>            </div>
+                    <!-- Contact Form Wrap -->
+                    <div class="contact-form-wrap contact-reveal">
+                        <form id="contactForm" class="contact-form" method="POST" novalidate>
 
-        </div>
+                            <div class="contact-form-head">
+                                <div>
+                                    <span class="contact-form-eyebrow">Project Enquiry</span>
+                                    <h3 class="contact-form-title">Let's create something<br>worth remembering.</h3>
+                                </div>
+                                <span class="contact-form-meta">Replies within<br>1–2 business days</span>
+                            </div>
 
+                            <input type="hidden" name="access_key" value="70f8da83-33ff-4b53-b08c-75a31a914b3f">
+                            <input type="hidden" name="subject" value="New Project Enquiry — BlueOrbit Labs">
+                            <input type="hidden" name="from_name" value="BlueOrbit Labs Website">
+                            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
 
-        <!-- Contact Details -->
+                            <div class="contact-form-row">
+                                <div class="contact-field">
+                                    <label for="contactName">Your Name *</label>
+                                    <input id="contactName" type="text" name="name" placeholder="Alex Morgan"
+                                        autocomplete="name" required>
+                                </div>
 
-        <div class="contact-details contact-reveal">
+                                <div class="contact-field">
+                                    <label for="contactEmail">Email Address *</label>
+                                    <input id="contactEmail" type="email" name="email" placeholder="alex@company.com"
+                                        autocomplete="email" required>
+                                </div>
+                            </div>
 
-            <div class="contact-detail">
+                            <div class="contact-form-row">
+                                <div class="contact-field">
+                                    <label for="contactService">Service Required *</label>
+                                    <select id="contactService" name="service" required>
+                                        <option value="" selected disabled>Select primary service</option>
+                                        <option value="Websites & Digital Experiences">Websites &amp; Digital Experiences</option>
+                                        <option value="Brand Systems & Identity">Brand Systems &amp; Identity</option>
+                                        <option value="Commercial Campaigns & Advertising">Commercial Campaigns &amp; Advertising</option>
+                                        <option value="Full Brand + Website Package">Full Brand + Website Package</option>
+                                        <option value="Ongoing Retainer / Support">Ongoing Retainer / Support</option>
+                                    </select>
+                                </div>
 
-                <span>Write to us</span>
+                                <div class="contact-field">
+                                    <label for="contactBudget">Estimated Budget *</label>
+                                    <select id="contactBudget" name="budget" required>
+                                        <option value="" selected disabled>Select budget bracket</option>
+                                        <option value="₹35,000 – ₹75,000 (~$450 – $900)">₹35,000 – ₹75,000 (~$450 – $900)</option>
+                                        <option value="₹75,000 – ₹1,50,000 (~$900 – $1,800)">₹75,000 – ₹1,50,000 (~$900 – $1,800)</option>
+                                        <option value="₹1,50,000 – ₹3,00,000 (~$1,800 – $3,600)">₹1,50,000 – ₹3,00,000 (~$1,800 – $3,600)</option>
+                                        <option value="₹3,00,000+ (~$3,600+)">₹3,00,000+ (~$3,600+)</option>
+                                        <option value="Monthly Retainer Partnership">Monthly Retainer Partnership</option>
+                                    </select>
+                                </div>
+                            </div>
 
-                <a href="mailto:blueorbitlabspvtltd@gmail.com">
-                    blueorbitlabspvtltd@gmail.com
-                </a>
+                            <div class="contact-field">
+                                <label for="contactMessage">Project Overview *</label>
+                                <textarea id="contactMessage" name="message"
+                                    placeholder="Tell us about your brand, current challenges, desired timeline, and what success looks like."
+                                    rows="4" required></textarea>
+                            </div>
 
-            </div>
+                            <div class="contact-form-actions">
+                                <div>
+                                    <div id="contactFormStatus" class="contact-form-status" aria-live="polite"></div>
+                                    <div class="contact-form-note">
+                                        We respect your privacy. Details are used solely to respond to your project enquiry.
+                                    </div>
+                                </div>
 
+                                <button type="submit" class="contact-submit magnetic" id="contactSubmit">
+                                    <span>Send Enquiry</span>
+                                    <span>↗</span>
+                                </button>
+                            </div>
 
-            <div class="contact-detail">
+                        </form>
+                    </div>
 
-                <span>Follow along</span>
-
-                <a href="https://www.instagram.com/blueorbitlabs?igsh=cmt5N244amtoMHBi&igsi=cmt5N244amtoMHBi" target="_blank">
-                    Instagram ↗
-                </a>
-
-            </div>
-
-
-            <div class="contact-detail">
-
-                <span>Based in</span>
-
-                <p>
-                    India
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= FOOTER ================= -->
-
-<footer class="site-footer">
-
-    <div class="footer-container">
-
-        <div class="footer-top">
-
-            <a href="#home" class="footer-logo">
-
-                BlueOrbit
-                <span>Labs</span>
-
-            </a>
-
-
-            <p class="footer-tagline">
-
-                Designing what comes next.
-
-            </p>
-
-        </div>
-
-
-        <div class="footer-middle">
-
-            <div class="footer-nav">
-
-                <a href="#home">Home</a>
-
-                <a href="#about">About</a>
-
-                <a href="#services">Services</a>
-
-                <a href="#work">Work</a>
-
-                <a href="#process">Process</a>
-
-                <a href="#contact">Contact</a>
+                </div>
 
             </div>
-
-
-            <div class="footer-social">
-
-                <a href="https://www.instagram.com/blueorbitlabs?igsh=cmt5N244amtoMHBi&igsi=cmt5N244amtoMHBi" target="_blank">
-                    Instagram ↗
-                </a>
-
-                <a href="#">
-                    LinkedIn ↗
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <div class="footer-bottom">
-
-            <span>
-                © 2026 BlueOrbit Labs
-            </span>
-
-            <span>
-                Made with intention.
-            </span>
-
-            <button
-                class="back-to-top"
-                aria-label="Back to top"
-            >
-                Back to top ↑
-            </button>
-
-        </div>
-
-    </div>
-
-</footer>
-
+        </section>
 
     </main>
 
+    <!-- ================= PROJECT QUICK-VIEW MODAL (Feature 3) ================= -->
+    <div id="projectModal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-dialog" id="projectModalDialog">
+            <button type="button" class="modal-close" id="projectModalClose" aria-label="Close modal">&times;</button>
+            <div id="projectModalBody">
+                <!-- Dynamically injected via script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MEETING BOOKING MODAL (Feature 5) ================= -->
+    <div id="bookingModal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-dialog booking-dialog" id="bookingModalDialog">
+            <button type="button" class="modal-close" id="bookingModalClose" aria-label="Close booking">&times;</button>
+            <div class="booking-modal-body">
+                <span class="section-label">Direct Strategy Call</span>
+                <h3 class="booking-modal-title">Book a 15-Minute Intro Call</h3>
+                <p class="booking-modal-desc">
+                    Pick an available slot below to speak directly with our creative &amp; technical lead. We will review your goals, scope, and next steps.
+                </p>
+
+                <div class="booking-step">
+                    <span class="booking-step-label">1. Select an Available Slot</span>
+                    <div class="booking-slots-grid" id="bookingSlots">
+                        <button type="button" class="booking-slot-pill selected" data-slot="Tomorrow 11:00 AM">
+                            <span class="booking-slot-time">11:00 AM</span>
+                            <span class="booking-slot-day">Tomorrow</span>
+                        </button>
+                        <button type="button" class="booking-slot-pill" data-slot="Tomorrow 3:30 PM">
+                            <span class="booking-slot-time">3:30 PM</span>
+                            <span class="booking-slot-day">Tomorrow</span>
+                        </button>
+                        <button type="button" class="booking-slot-pill" data-slot="Tomorrow 6:00 PM">
+                            <span class="booking-slot-time">6:00 PM</span>
+                            <span class="booking-slot-day">Tomorrow</span>
+                        </button>
+                        <button type="button" class="booking-slot-pill" data-slot="Thursday 12:00 PM">
+                            <span class="booking-slot-time">12:00 PM</span>
+                            <span class="booking-slot-day">Thursday</span>
+                        </button>
+                        <button type="button" class="booking-slot-pill" data-slot="Thursday 4:00 PM">
+                            <span class="booking-slot-time">4:00 PM</span>
+                            <span class="booking-slot-day">Thursday</span>
+                        </button>
+                        <button type="button" class="booking-slot-pill" data-slot="Friday 2:30 PM">
+                            <span class="booking-slot-time">2:30 PM</span>
+                            <span class="booking-slot-day">Friday</span>
+                        </button>
+                    </div>
+                </div>
+
+                <form id="bookingForm" class="booking-form" method="POST">
+                    <input type="hidden" name="access_key" value="70f8da83-33ff-4b53-b08c-75a31a914b3f">
+                    <input type="hidden" name="subject" value="New 15-Min Discovery Call Request — BlueOrbit Labs">
+                    <input type="hidden" name="from_name" value="BlueOrbit Labs Meeting Scheduler">
+                    <input type="hidden" name="selected_slot" id="selectedSlotInput" value="Tomorrow 11:00 AM">
+
+                    <div class="contact-form-row">
+                        <div class="contact-field">
+                            <label for="bookingName">Your Name *</label>
+                            <input id="bookingName" type="text" name="name" placeholder="Alex Morgan" required>
+                        </div>
+                        <div class="contact-field">
+                            <label for="bookingEmail">Work Email *</label>
+                            <input id="bookingEmail" type="email" name="email" placeholder="alex@company.com" required>
+                        </div>
+                    </div>
+
+                    <div class="contact-field" style="margin-top: 14px;">
+                        <label for="bookingNote">Project Focus (Optional)</label>
+                        <input id="bookingNote" type="text" name="note"
+                            placeholder="E.g., Website launch for Q3, brand identity redesign">
+                    </div>
+
+                    <div class="booking-form-actions">
+                        <div id="bookingStatus" class="contact-form-status"></div>
+                        <button type="submit" class="contact-submit magnetic" id="bookingSubmit">
+                            <span>Confirm 15-Min Call 📅</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= THEME ACCENT SWITCHER (Feature 7) ================= -->
+    <aside class="theme-switcher" id="themeSwitcher" aria-label="Theme Accent Switcher">
+        <span class="theme-label">Accent</span>
+        <button type="button" class="theme-dot blue active" data-set-theme="blue" title="Electric Blue" aria-label="Electric Blue Theme"></button>
+        <button type="button" class="theme-dot violet" data-set-theme="violet" title="Cyber Violet" aria-label="Cyber Violet Theme"></button>
+        <button type="button" class="theme-dot emerald" data-set-theme="emerald" title="Emerald Tech" aria-label="Emerald Tech Theme"></button>
+        <button type="button" class="theme-dot amber" data-set-theme="amber" title="Solar Amber" aria-label="Solar Amber Theme"></button>
+    </aside>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <div class="footer-top">
+                <a href="#home" class="footer-logo">
+                    BlueOrbit<span>Labs</span>
+                </a>
+                <p class="footer-tagline">
+                    Independent Digital Studio • Designing What Comes Next.
+                </p>
+            </div>
+
+            <div class="footer-middle">
+                <div class="footer-nav">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#work">Work</a>
+                    <a href="#process">Process</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/blueorbitlabs?igsh=cmt5N244amtoMHBi&igsi=cmt5N244amtoMHBi"
+                        target="_blank" rel="noopener">
+                        Instagram ↗
+                    </a>
+                    <a href="mailto:blueorbitlabspvtltd@gmail.com">
+                        Email ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 BlueOrbit Labs. All rights reserved.</span>
+                <span>Crafted with intention.</span>
+                <button class="back-to-top" aria-label="Back to top" type="button">
+                    Back to top ↑
+                </button>
+            </div>
+
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 

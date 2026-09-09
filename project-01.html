@@ -2,403 +2,207 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <title>Vikram Dev Studio — Editorial Portfolio &amp; Identity — BlueOrbit Labs</title>
+    <meta name="description"
+        content="Vikram Dev Studio — An editorial web experience and portfolio designed and developed by BlueOrbit Labs.">
 
-    <meta
-        name="description"
-        content="Personal Portfolio — A web design and development project by BlueOrbit Labs."
-    >
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="shortcut icon" href="assets/FAVICON.png" type="image/png">
 
-    <title>Personal Portfolio — BlueOrbit Labs</title>
-
-    <link
-        rel="preconnect"
-        href="https://fonts.googleapis.com"
-    >
-
-    <link
-        rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin
-    >
-
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-    >
+        rel="stylesheet">
 
-    <link
-        rel="stylesheet"
-        href="styles.css"
-    >
-
+    <!-- Theme Preference Initialization -->
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('blueorbit_accent');
+            if (savedTheme) {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
+<body class="project-detail-page">
 
-<body class="project-page">
-
-
-    <!-- ================= CURSOR ================= -->
-
+    <!-- Custom Cursor -->
     <div class="cursor"></div>
-
     <div class="cursor-follower"></div>
 
-
     <!-- ================= NAVBAR ================= -->
-
     <header class="navbar">
-
         <div class="nav-container">
 
-
-            <a
-                href="index.html#home"
-                class="logo magnetic"
-            >
-
+            <a href="index.html#home" class="logo magnetic" aria-label="BlueOrbit Labs Home">
                 <span class="logo-mark">
                     <span></span>
                 </span>
-
                 <span class="logo-text">
                     BlueOrbit<span>Labs</span>
                 </span>
-
             </a>
 
-
             <nav class="nav-links">
-
-                <a
-                    href="index.html#home"
-                    class="nav-link"
-                >
-                    Home
-                </a>
-
-                <a
-                    href="index.html#about"
-                    class="nav-link"
-                >
-                    About
-                </a>
-
-                <a
-                    href="index.html#services"
-                    class="nav-link"
-                >
-                    Services
-                </a>
-
-                <a
-                    href="index.html#work"
-                    class="nav-link active"
-                >
-                    Work
-                </a>
-
-                <a
-                    href="index.html#contact"
-                    class="nav-link"
-                >
-                    Contact
-                </a>
-
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#services" class="nav-link">Services</a>
+                <a href="index.html#work" class="nav-link active">Work</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
             </nav>
 
-
-            <a
-                href="index.html#contact"
-                class="nav-cta magnetic"
-            >
-                Let's Talk
+            <a href="index.html#contact" class="nav-cta magnetic">
+                Start a Project
                 <span>↗</span>
             </a>
 
-        </div>
+            <button class="menu-toggle" aria-label="Open navigation" type="button">
+                <span></span>
+                <span></span>
+            </button>
 
+        </div>
     </header>
 
-
-    <!-- ================= PROJECT ================= -->
-
-    <main class="project-detail">
-
-    <section class="project-detail-hero">
-
-        <div class="project-detail-container">
-
-            <a href="index.html#work" class="project-back">
-                ← Back to selected work
-            </a>
-
-            <div class="project-detail-heading">
-
-                <div>
-
-                    <span class="project-detail-number">
-                        01 / WEBSITE
-                    </span>
-
-                    <h1>
-                        Personal
-                        <span>Portfolio.</span>
-                    </h1>
-
-                </div>
-
-                <p>
-                    A modern portfolio experience designed to present work with clarity,
-                    strong typography and responsive interactions.
-                </p>
-
-            </div>
-
-            <div class="project-main-preview">
-                <img src="assets/portfolio project/1.png" alt="Portfolio Website">
-            </div>
-
+    <!-- ================= MOBILE MENU ================= -->
+    <div class="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu-inner">
+            <nav>
+                <a href="index.html#home" class="mobile-link">Home</a>
+                <a href="index.html#about" class="mobile-link">About</a>
+                <a href="index.html#services" class="mobile-link">Services</a>
+                <a href="index.html#work" class="mobile-link">Work</a>
+                <a href="index.html#contact" class="mobile-link">Contact</a>
+            </nav>
         </div>
+    </div>
 
-    </section>
+    <!-- ================= MAIN ================= -->
+    <main>
 
-    <!-- Facts -->
+        <!-- Project Hero -->
+        <section class="project-detail-hero">
+            <div class="project-detail-container">
 
-    <section class="case-facts">
-
-        <div class="project-detail-container">
-
-            <div class="facts-grid">
-
-                <div>
-                    <span>Service</span>
-                    <strong>Web Design & Development</strong>
-                </div>
-
-                <div>
-                    <span>Industry</span>
-                    <strong>Personal Brand</strong>
-                </div>
-
-                <div>
-                    <span>Built With</span>
-                    <strong>HTML • CSS • JavaScript</strong>
-                </div>
-
-                <div>
-                    <span>Type</span>
-                    <strong>Responsive Website</strong>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Overview -->
-
-    <section class="case-section">
-
-        <div class="project-detail-container">
-
-            <div class="case-grid">
-
-                <h2>
-                    Built around
-                    <span>clarity.</span>
-                </h2>
-
-                <div>
-
-                    <p>
-                        The objective was to create a portfolio that feels premium without
-                        becoming visually overwhelming. Every decision—from typography to
-                        spacing—was made to keep the work as the primary focus.
-                    </p>
-
-                    <p>
-                        The final result is a responsive experience that adapts naturally
-                        across desktop, tablet and mobile devices.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Showcase -->
-
-    <section class="case-section">
-
-        <div class="project-detail-container">
-
-            <div class="case-image-large">
-                <img src="assets/portfolio project/1.png" alt="">
-            </div>
-
-            <div class="case-image-grid">
-
-                <div>
-                    <img src="assets/portfolio project/1.png" alt="">
-                </div>
-
-                <div class="case-copy">
-
-                    <h3>Editorial layout.</h3>
-
-                    <p>
-                        Large spacing, restrained color accents and subtle motion create
-                        an interface that feels confident rather than busy.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- CTA -->
-
-    <section class="project-live">
-
-        <div class="project-detail-container">
-
-            <div class="project-live-inner">
-
-                <div>
-
-                    <span class="project-live-label">
-                        Live Website
-                    </span>
-
-                    <h2>
-                        Explore the
-                        <em>project.</em>
-                    </h2>
-
-                </div>
-
-                <a href="https://vikramsportfolioo.netlify.app/"
-                   target="_blank"
-                   class="project-live-button magnetic">
-
-                    <span>Visit Website</span>
-                    <span>↗</span>
-
+                <a href="index.html#work" class="project-back">
+                    ← Back to Selected Work
                 </a>
 
+                <div class="project-detail-heading">
+                    <div>
+                        <span class="project-detail-number">06 / Editorial Web Experience</span>
+                        <h1>
+                            Vikram Dev
+                            <span>Studio.</span>
+                        </h1>
+                    </div>
+                    <p>
+                        A contemporary editorial portfolio experience designed to showcase creative development,
+                        physics-driven micro-interactions, and dark-mode typographic hierarchy.
+                    </p>
+                </div>
+
+                <div class="project-main-preview">
+                    <img src="assets/portfolio project/1.png" alt="Vikram Dev Studio Web Experience Preview">
+                </div>
+
+                <div class="project-meta-grid">
+                    <div>
+                        <span>Client</span>
+                        <strong>Vikram Dev Studio</strong>
+                    </div>
+                    <div>
+                        <span>Service</span>
+                        <strong>UI/UX &amp; Web Development</strong>
+                    </div>
+                    <div>
+                        <span>Technologies</span>
+                        <strong>HTML5 • CSS3 • JavaScript</strong>
+                    </div>
+                    <div>
+                        <span>Deliverable</span>
+                        <strong>Responsive Web Platform</strong>
+                    </div>
+                </div>
+
             </div>
+        </section>
 
-        </div>
+        <!-- Project Overview -->
+        <section class="project-overview">
+            <div class="project-detail-container">
+                <div class="project-overview-grid">
+                    <div>
+                        <span class="section-label">Case Study Overview</span>
+                        <h2>
+                            Built around
+                            <span>clarity &amp; rhythm.</span>
+                        </h2>
+                    </div>
+                    <div>
+                        <p>
+                            The core design objective was to build a digital presence that feels premium, confident,
+                            and responsive without succumbing to unnecessary visual clutter.
+                        </p>
+                        <p>
+                            We implemented custom magnetic physics, an ambient dark color palette, and fluid typography
+                            that scales smoothly across mobile, tablet, and ultra-wide desktop monitors.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    </section>
+        <!-- Project Live CTA -->
+        <section class="project-live">
+            <div class="project-detail-container">
+                <div class="project-live-inner">
+                    <div>
+                        <span class="section-label">Live Platform</span>
+                        <h2>
+                            Experience the
+                            <span>live build.</span>
+                        </h2>
+                    </div>
+                    <a href="https://vikramsportfolioo.netlify.app/" target="_blank" rel="noopener"
+                        class="project-live-button magnetic">
+                        <span>Visit Website</span>
+                        <span>↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
 
-    <!-- Next -->
-
-    <section class="case-next">
-
-        <div class="project-detail-container">
-
-            <a href="project-02.html" class="next-link">
-
-                <span>Next Project</span>
-
-                <h3>Logo Design →</h3>
-
-            </a>
-
-        </div>
-
-    </section>
-
-</main>
+    </main>
 
     <!-- ================= FOOTER ================= -->
-
     <footer class="site-footer">
-
         <div class="footer-container">
-
             <div class="footer-top">
-
-                <a
-                    href="index.html#home"
-                    class="footer-logo"
-                >
-                    BlueOrbit<span>.</span>
+                <a href="index.html#home" class="footer-logo">
+                    BlueOrbit<span>Labs</span>
                 </a>
-
-
                 <p class="footer-tagline">
-
-                    Digital experiences
-                    <br>
-                    made to move.
-
+                    Next Project: <a href="project-03.html" style="color: var(--blue-light); text-decoration: underline;">Bella Vista Restaurant ↗</a>
                 </p>
-
-
-                <a
-                    href="index.html#contact"
-                    class="footer-cta"
-                >
-
-                    Start a project
-
-                    <span>
-                        ↗
-                    </span>
-
-                </a>
-
             </div>
-
-
             <div class="footer-bottom">
-
-                <span>
-                    © 2026 BLUEORBIT LABS
-                </span>
-
-                <span>
-                    DESIGNED & BUILT WITH INTENT
-                </span>
-
-                <a href="index.html#home">
-                    BACK TO TOP ↑
-                </a>
-
+                <span>© 2026 BlueOrbit Labs. All rights reserved.</span>
+                <a href="index.html#work" class="back-to-top">← All Projects</a>
             </div>
-
         </div>
-
     </footer>
 
-
-    <!-- ================= JS ================= -->
-
     <script src="script.js"></script>
-<script>
-/* Return to Work without replaying the homepage preloader. */
-document.querySelectorAll(".project-back").forEach((link) => {
-    link.addEventListener("click", () => {
-        sessionStorage.setItem("blueorbitSkipPreloader", "true");
-    });
-});
-</script>
+
 </body>
 
 </html>

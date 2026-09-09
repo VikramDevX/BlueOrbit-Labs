@@ -2,424 +2,207 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <title>Aura Brand System — Minimalist Geometric Identity — BlueOrbit Labs</title>
+    <meta name="description"
+        content="Aura Brand System — A distinctive geometric logo and visual identity system created by BlueOrbit Labs.">
 
-    <meta
-        name="description"
-        content="Logo Design — A branding project by BlueOrbit Labs."
-    >
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="shortcut icon" href="assets/FAVICON.png" type="image/png">
 
-    <title>Logo Design — BlueOrbit Labs</title>
-
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        rel="preconnect"
-        href="https://fonts.googleapis.com"
-    >
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 
-    <link
-        rel="preconnect"
-        href="https://fonts.googleapis.com"
-    >
-
-    <link
-        rel="stylesheet"
-        href="styles.css"
-    >
-
+    <!-- Theme Preference Initialization -->
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('blueorbit_accent');
+            if (savedTheme) {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
-
-<body class="project-page">
-
-
-    <!-- ================= NAVBAR ================= -->
-
-    <header class="navbar">
-
-        <div class="nav-container">
-
-            <a
-                href="index.html#home"
-                class="logo"
-            >
-
-                <span class="logo-mark">
-                    <span></span>
-                </span>
-
-                <span class="logo-text">
-                    BlueOrbit<span>Labs</span>
-                </span>
-
-            </a>
-
-
-            <nav class="nav-links">
-
-                <a href="index.html#home"
-                   class="nav-link">
-                    Home
-                </a>
-
-                <a href="index.html#about"
-                   class="nav-link">
-                    About
-                </a>
-
-                <a href="index.html#services"
-                   class="nav-link">
-                    Services
-                </a>
-
-                <a href="index.html#work"
-                   class="nav-link active">
-                    Work
-                </a>
-
-                <a href="index.html#contact"
-                   class="nav-link">
-                    Contact
-                </a>
-
-            </nav>
-
-
-            <a
-                href="index.html#contact"
-                class="nav-cta"
-            >
-                Let's Talk
-                <span>↗</span>
-            </a>
-
-        </div>
-
-    </header>
+<body class="project-detail-page">
 
     <!-- Custom Cursor -->
     <div class="cursor"></div>
     <div class="cursor-follower"></div>
 
-    <!-- ================= PROJECT ================= -->
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <div class="nav-container">
 
-    <main class="project-detail">
-
-    <!-- HERO -->
-
-    <section class="project-detail-hero">
-
-        <div class="project-detail-container">
-
-            <a href="index.html#work" class="project-back">
-                ← Back to selected work
+            <a href="index.html#home" class="logo magnetic" aria-label="BlueOrbit Labs Home">
+                <span class="logo-mark">
+                    <span></span>
+                </span>
+                <span class="logo-text">
+                    BlueOrbit<span>Labs</span>
+                </span>
             </a>
 
-            <div class="project-detail-heading">
+            <nav class="nav-links">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#services" class="nav-link">Services</a>
+                <a href="index.html#work" class="nav-link active">Work</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </nav>
 
-                <div>
+            <a href="index.html#contact" class="nav-cta magnetic">
+                Start a Project
+                <span>↗</span>
+            </a>
 
-                    <span class="project-detail-number">
-                        02 / BRANDING
-                    </span>
-
-                    <h1>
-                        Logo
-                        <span>Design.</span>
-                    </h1>
-
-                </div>
-
-                <p>
-                    A focused brand identity project centered around creating a logo
-                    that's distinctive, adaptable, and instantly recognizable across
-                    both digital and print applications.
-                </p>
-
-            </div>
-
-            <div class="project-main-preview logo-detail-image">
-
-                <img src="assets/Logo Design/1.png"
-                     alt="Logo Design">
-
-            </div>
-
-            <div class="project-meta-grid">
-
-                <div>
-
-                    <span>Project</span>
-                    <strong>Logo Design</strong>
-
-                </div>
-
-                <div>
-
-                    <span>Service</span>
-                    <strong>Brand Identity</strong>
-
-                </div>
-
-                <div>
-
-                    <span>Deliverable</span>
-                    <strong>Primary Logo System</strong>
-
-                </div>
-
-            </div>
+            <button class="menu-toggle" aria-label="Open navigation" type="button">
+                <span></span>
+                <span></span>
+            </button>
 
         </div>
+    </header>
 
-    </section>
-
-    <!-- OVERVIEW -->
-
-    <section class="project-overview">
-
-        <div class="project-detail-container">
-
-            <div class="project-section-label">
-                Project Overview
-            </div>
-
-            <div class="project-overview-grid">
-
-                <h2>
-                    A mark designed
-                    <span>to be remembered.</span>
-                </h2>
-
-                <div>
-
-                    <p>
-                        The objective was to create a visual identity that feels
-                        distinctive without relying on unnecessary complexity.
-                        Every element was refined to keep the mark balanced,
-                        memorable, and flexible across different applications.
-                    </p>
-
-                    <p>
-                        Rather than following trends, the direction focused on
-                        timeless proportions, clear spacing, and a restrained
-                        visual language that allows the logo to remain confident
-                        at every scale.
-                    </p>
-
-                </div>
-
-            </div>
-
+    <!-- ================= MOBILE MENU ================= -->
+    <div class="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu-inner">
+            <nav>
+                <a href="index.html#home" class="mobile-link">Home</a>
+                <a href="index.html#about" class="mobile-link">About</a>
+                <a href="index.html#services" class="mobile-link">Services</a>
+                <a href="index.html#work" class="mobile-link">Work</a>
+                <a href="index.html#contact" class="mobile-link">Contact</a>
+            </nav>
         </div>
+    </div>
 
-    </section>
+    <!-- ================= MAIN ================= -->
+    <main>
 
-    <!-- PRIMARY SHOWCASE -->
+        <!-- Project Hero -->
+        <section class="project-detail-hero">
+            <div class="project-detail-container">
 
-    <section class="project-gallery">
-
-        <div class="project-detail-container">
-
-            <div class="project-section-label">
-                Identity Showcase
-            </div>
-
-            <div class="project-gallery-main logo-showcase">
-
-                <img src="assets/Logo Design/1.png"
-                     alt="Logo Showcase">
-
-            </div>
-
-            <div class="project-gallery-secondary">
-
-                <div>
-
-                    <img src="assets/Logo Design/1.png"
-                         alt="Logo Detail">
-
-                </div>
-
-                <div class="project-gallery-copy">
-
-                    <span>01</span>
-
-                    <h3>
-                        Designed for versatility.
-                    </h3>
-
-                    <p>
-                        The identity was built to remain visually balanced across
-                        digital interfaces, printed materials, and future brand
-                        touchpoints without losing its character.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- DESIGN NOTES -->
-
-    <section class="project-overview">
-
-        <div class="project-detail-container">
-
-            <div class="project-section-label">
-                Design Notes
-            </div>
-
-            <div class="project-overview-grid">
-
-                <h2>
-                    Simple.
-                    <span>Intentional.</span>
-                </h2>
-
-                <div>
-
-                    <p>
-                        Strong identities rarely come from adding more—they come
-                        from removing everything that isn't essential. The logo
-                        relies on proportion, rhythm, and clean geometry instead
-                        of decorative elements.
-                    </p>
-
-                    <p>
-                        This restrained approach creates an identity that feels
-                        premium today while remaining adaptable for future brand
-                        evolution.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- FINAL PRESENTATION -->
-
-    <section class="project-gallery">
-
-        <div class="project-detail-container">
-
-            <div class="project-section-label">
-                Final Presentation
-            </div>
-
-            <div class="project-gallery-main logo-showcase">
-
-                <img src="assets/Logo Design/1.png"
-                     alt="Final Logo Presentation">
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- CTA -->
-
-    <section class="project-live">
-
-        <div class="project-detail-container">
-
-            <div class="project-live-inner">
-
-                <div>
-
-                    <span class="project-live-label">
-                        Need an identity?
-                    </span>
-
-                    <h2>
-                        Let's build
-                        <em>your brand.</em>
-                    </h2>
-
-                </div>
-
-                <a href="index.html#contact"
-                   class="project-live-button magnetic">
-
-                    <span>Start a Project</span>
-                    <span>↗</span>
-
+                <a href="index.html#work" class="project-back">
+                    ← Back to Selected Work
                 </a>
 
+                <div class="project-detail-heading">
+                    <div>
+                        <span class="project-detail-number">05 / Brand Identity System</span>
+                        <h1>
+                            Aura Visual
+                            <span>Identity.</span>
+                        </h1>
+                    </div>
+                    <p>
+                        A distinctive visual identity project centered around engineering a mark that is timeless,
+                        versatile, and instantly memorable across digital products and physical packaging.
+                    </p>
+                </div>
+
+                <div class="project-main-preview">
+                    <img src="assets/Logo Design/1.png" alt="Aura Logo Design and Identity Preview"
+                        style="max-height: 480px; padding: 40px; background: #080a0f;">
+                </div>
+
+                <div class="project-meta-grid">
+                    <div>
+                        <span>Client</span>
+                        <strong>Aura Technologies</strong>
+                    </div>
+                    <div>
+                        <span>Service</span>
+                        <strong>Brand Strategy &amp; Identity</strong>
+                    </div>
+                    <div>
+                        <span>Deliverable</span>
+                        <strong>Logo System &amp; Guidelines</strong>
+                    </div>
+                    <div>
+                        <span>Year</span>
+                        <strong>2026</strong>
+                    </div>
+                </div>
+
             </div>
+        </section>
 
-        </div>
+        <!-- Project Overview -->
+        <section class="project-overview">
+            <div class="project-detail-container">
+                <div class="project-overview-grid">
+                    <div>
+                        <span class="section-label">Design Strategy</span>
+                        <h2>
+                            A symbol crafted
+                            <span>for enduring recall.</span>
+                        </h2>
+                    </div>
+                    <div>
+                        <p>
+                            In crowded digital environments, visual clarity is power. We reduced the mark to its purest
+                            geometric essence—balancing mathematical proportion with an unmistakable silhouette.
+                        </p>
+                        <p>
+                            The result is a responsive identity system that scales flawlessly from a 16px browser favicon
+                            to massive architectural signage with zero loss in fidelity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    </section>
+        <!-- Project Live CTA -->
+        <section class="project-live">
+            <div class="project-detail-container">
+                <div class="project-live-inner">
+                    <div>
+                        <span class="section-label">Start a Project</span>
+                        <h2>
+                            Need a distinctive
+                            <span>brand identity?</span>
+                        </h2>
+                    </div>
+                    <a href="index.html#contact" class="project-live-button magnetic">
+                        <span>Get in Touch</span>
+                        <span>↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
 
-</main>
+    </main>
 
     <!-- ================= FOOTER ================= -->
-
     <footer class="site-footer">
-
         <div class="footer-container">
-
             <div class="footer-top">
-
-                <a
-                    href="index.html#home"
-                    class="footer-logo"
-                >
-                    BlueOrbit<span>.</span>
+                <a href="index.html#home" class="footer-logo">
+                    BlueOrbit<span>Labs</span>
                 </a>
-
                 <p class="footer-tagline">
-                    Digital experiences
-                    <br>
-                    made to move.
+                    Next Project: <a href="project-05.html" style="color: var(--blue-light); text-decoration: underline;">VANTA Architecture ↗</a>
                 </p>
-
             </div>
-
-
             <div class="footer-bottom">
-
-                <span>
-                    © 2026 BLUEORBIT LABS
-                </span>
-
-                <span>
-                    DESIGNED & BUILT WITH INTENT
-                </span>
-
-                <a href="index.html#home">
-                    BACK TO TOP ↑
-                </a>
-
+                <span>© 2026 BlueOrbit Labs. All rights reserved.</span>
+                <a href="index.html#work" class="back-to-top">← All Projects</a>
             </div>
-
         </div>
-
     </footer>
 
-
     <script src="script.js"></script>
-<script>
-/* Return to Work without replaying the homepage preloader. */
-document.querySelectorAll(".project-back").forEach((link) => {
-    link.addEventListener("click", () => {
-        sessionStorage.setItem("blueorbitSkipPreloader", "true");
-    });
-});
-</script>
+
 </body>
 
 </html>
