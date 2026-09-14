@@ -1495,10 +1495,22 @@ body.cursor-hidden .cursor-follower {
 /* =========================
    PROCESS SECTION
 ========================= */
+.process-section {
+    padding: 140px 0 120px;
+    position: relative;
+}
+
+.process-container {
+    width: min(calc(100% - 64px), var(--container));
+    margin: 0 auto;
+}
+
 .process-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
     margin-bottom: 30px;
 }
 
@@ -2284,67 +2296,6 @@ body.cursor-hidden .cursor-follower {
     gap: 16px;
 }
 
-/* =========================================================
-   DYNAMIC THEME ACCENT SWITCHER (FEATURE 7)
-========================================================= */
-.theme-switcher {
-    position: fixed;
-    bottom: 24px;
-    right: 24px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 14px;
-    background: rgba(10, 13, 19, 0.88);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-    border: 1px solid var(--border-hover);
-    border-radius: var(--radius-full);
-    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55);
-    z-index: 9000;
-    transition: transform 0.25s ease, border-color 0.25s ease;
-}
-
-.theme-switcher:hover {
-    transform: scale(1.04);
-    border-color: rgba(255, 255, 255, 0.35);
-}
-
-.theme-label {
-    font-family: "Space Grotesk", sans-serif;
-    font-size: 10px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: var(--text-dim);
-    margin-right: 2px;
-}
-
-.theme-dot {
-    position: relative;
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    cursor: pointer;
-    border: 2px solid transparent;
-    transition: transform 0.2s ease, border-color 0.2s ease;
-}
-
-.theme-dot:hover {
-    transform: scale(1.22);
-}
-
-.theme-dot.active {
-    border-color: #ffffff;
-    transform: scale(1.15);
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
-}
-
-.theme-dot.blue { background: #3984ff; }
-.theme-dot.violet { background: #a855f7; }
-.theme-dot.emerald { background: #10b981; }
-.theme-dot.amber { background: #f59e0b; }
-
 /* =========================
    FOOTER
 ========================= */
@@ -2783,6 +2734,7 @@ body.cursor-hidden .cursor-follower {
     .hero-container,
     .about-container,
     .work-container,
+    .process-container,
     .contact-container,
     .footer-container,
     .project-detail-container {
@@ -2847,14 +2799,5 @@ body.cursor-hidden .cursor-follower {
     }
     .booking-slots-grid {
         grid-template-columns: 1fr;
-    }
-    .theme-switcher {
-        bottom: 16px;
-        right: 16px;
-        padding: 6px 10px;
-    }
-    .theme-dot {
-        width: 16px;
-        height: 16px;
     }
 }

@@ -1,50 +1,19 @@
 /* =========================================================
    BLUEORBIT LABS — Interactive System Engine
-   Canvas Particle Mesh, Quick-View Modal, Booking, & Theme Switcher
+   Canvas Particle Mesh, Quick-View Modal, & Booking System
 ========================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
 
     /* =========================================================
-       1. DYNAMIC THEME ACCENT SWITCHER (FEATURE 7)
+       1. ACCENT THEME INITIALIZATION
     ========================================================= */
-    const themeDots = document.querySelectorAll(".theme-dot");
-    const htmlElement = document.documentElement;
-
-    let currentAccentRGB = "57, 132, 255";
-
-    const updateAccentRGB = () => {
-        const computed = getComputedStyle(htmlElement).getPropertyValue("--accent-rgb").trim();
-        if (computed) {
-            currentAccentRGB = computed;
-        }
-    };
-
-    const setTheme = (themeName) => {
-        if (themeName === "blue") {
-            htmlElement.removeAttribute("data-theme");
-        } else {
-            htmlElement.setAttribute("data-theme", themeName);
-        }
-        localStorage.setItem("blueorbit_accent", themeName);
-
-        themeDots.forEach((dot) => {
-            dot.classList.toggle("active", dot.getAttribute("data-set-theme") === themeName);
-        });
-
-        updateAccentRGB();
-    };
-
-    // Initialize active dot based on saved theme
-    const savedTheme = localStorage.getItem("blueorbit_accent") || "blue";
-    setTheme(savedTheme);
-
-    themeDots.forEach((dot) => {
-        dot.addEventListener("click", () => {
-            const theme = dot.getAttribute("data-set-theme");
-            setTheme(theme);
-        });
-    });
+    // Default signature brand accent (Electric Blue)
+    const currentAccentRGB = "57, 132, 255";
+    try {
+        localStorage.removeItem("blueorbit_accent");
+    } catch (e) {}
+    document.documentElement.removeAttribute("data-theme");
 
 
     /* =========================================================
@@ -521,7 +490,7 @@ document.addEventListener("DOMContentLoaded", () => {
         };
         animateFollower();
 
-        const interactiveSelectors = "a, button, .magnetic, .filter-btn, .faq-trigger, .service-card, .project-panel, .theme-dot, .booking-slot-pill";
+        const interactiveSelectors = "a, button, .magnetic, .filter-btn, .faq-trigger, .service-card, .project-panel, .booking-slot-pill";
         document.querySelectorAll(interactiveSelectors).forEach((el) => {
             el.addEventListener("mouseenter", () => document.body.classList.add("cursor-hover"));
             el.addEventListener("mouseleave", () => document.body.classList.remove("cursor-hover"));
