@@ -2820,36 +2820,7 @@ body.cursor-hidden .cursor-follower {
    NEW AGENCY FEATURES & ELEVATIONS
 ========================================================= */
 
-/* 1. DYNAMIC HERO HEADLINE ROTATOR */
-.hero-rotator-wrap {
-    display: inline-block;
-    position: relative;
-    vertical-align: top;
-}
-.hero-rotator {
-    display: inline-block;
-    transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1), transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    will-change: transform, opacity;
-}
-.hero-rotator.fade-out {
-    opacity: 0;
-    transform: translateY(-10px);
-}
-.hero-rotator.fade-in {
-    animation: rotatorSlideIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-@keyframes rotatorSlideIn {
-    from {
-        opacity: 0;
-        transform: translateY(12px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* 2. CLIENT & PARTNER BRAND BAR */
+/* 1. CLIENT & PARTNER BRAND BAR */
 .partners-bar-section {
     padding: 36px 24px 44px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
@@ -2909,7 +2880,7 @@ body.cursor-hidden .cursor-follower {
     color: #ffffff;
 }
 
-/* 3. THE STUDIO ADVANTAGE CARD */
+/* 2. THE STUDIO ADVANTAGE CARD */
 .studio-advantage-card {
     margin: 36px 0 44px;
     padding: 36px 40px;
@@ -2986,7 +2957,7 @@ body.cursor-hidden .cursor-follower {
     line-height: 1.4;
 }
 
-/* 4. PROJECT IMPACT BADGES */
+/* 3. PROJECT IMPACT BADGES */
 .project-impact-badge {
     display: inline-block;
     font-size: 12px;
@@ -3000,286 +2971,7 @@ body.cursor-hidden .cursor-follower {
     letter-spacing: 0.02em;
 }
 
-/* 5. ENGAGEMENT MODELS (WAYS OF WORKING) */
-.engagement-section {
-    padding: 120px 0;
-    position: relative;
-    background: radial-gradient(circle at 50% 0%, rgba(57, 132, 255, 0.05) 0%, transparent 60%);
-}
-.engagement-container {
-    max-width: var(--container);
-    margin: 0 auto;
-    padding: 0 24px;
-}
-.engagement-header {
-    max-width: 760px;
-    margin-bottom: 56px;
-}
-.engagement-heading {
-    font-size: clamp(32px, 5vw, 48px);
-    line-height: 1.15;
-    margin-top: 16px;
-    margin-bottom: 20px;
-}
-.engagement-heading span {
-    color: var(--text-muted);
-}
-.engagement-intro {
-    font-size: 17px;
-    color: var(--text-muted);
-    line-height: 1.6;
-}
-.engagement-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-}
-.engagement-card {
-    background: var(--surface-card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    padding: 38px 32px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    position: relative;
-    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-}
-.engagement-card:hover {
-    transform: translateY(-4px);
-    border-color: var(--border-hover);
-    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
-}
-.engagement-card.featured {
-    background: linear-gradient(180deg, rgba(22, 28, 38, 0.95) 0%, rgba(15, 19, 26, 0.95) 100%);
-    border-color: rgba(57, 132, 255, 0.35);
-    box-shadow: 0 25px 50px -12px rgba(57, 132, 255, 0.15);
-}
-.model-popular-tag {
-    position: absolute;
-    top: -12px;
-    right: 28px;
-    background: var(--blue);
-    color: #ffffff;
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    padding: 4px 12px;
-    border-radius: var(--radius-full);
-    box-shadow: 0 4px 12px rgba(57, 132, 255, 0.4);
-}
-.model-badge {
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--blue-light);
-    margin-bottom: 12px;
-}
-.model-title {
-    font-size: 26px;
-    margin-bottom: 8px;
-    color: #ffffff;
-}
-.model-sub {
-    font-size: 14px;
-    color: var(--text-muted);
-    margin-bottom: 16px;
-    min-height: 42px;
-    line-height: 1.5;
-}
-.model-timeline {
-    font-size: 13px;
-    color: var(--text-dim);
-    padding-bottom: 18px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 22px;
-}
-.model-timeline strong {
-    color: #ffffff;
-    margin-left: 4px;
-}
-.model-features {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-bottom: 32px;
-}
-.model-features li {
-    font-size: 14px;
-    color: var(--text-muted);
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    line-height: 1.45;
-}
-.model-features li span {
-    color: var(--blue-light);
-    font-weight: 700;
-}
-.model-cta {
-    width: 100%;
-    justify-content: center;
-    text-align: center;
-}
-
-/* 6. INTERACTIVE ESTIMATOR WIDGET */
-.estimator-wrap {
-    margin-bottom: 50px;
-    width: 100%;
-}
-.estimator-card {
-    background: linear-gradient(135deg, rgba(22, 28, 38, 0.8) 0%, rgba(10, 13, 19, 0.95) 100%);
-    border: 1px solid rgba(57, 132, 255, 0.22);
-    border-radius: var(--radius-lg);
-    padding: 38px;
-    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.06);
-}
-.estimator-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    margin-bottom: 28px;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-.estimator-badge {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--blue-light);
-    margin-bottom: 6px;
-}
-.estimator-title {
-    font-size: clamp(22px, 3vw, 28px);
-    color: #ffffff;
-}
-.estimator-tagline {
-    font-size: 13px;
-    color: var(--text-dim);
-}
-.estimator-group {
-    margin-bottom: 24px;
-}
-.estimator-label {
-    display: block;
-    font-size: 13px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--text-muted);
-    margin-bottom: 12px;
-}
-.estimator-pills {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 10px;
-}
-.estimator-pill {
-    padding: 13px 16px;
-    background: rgba(15, 19, 26, 0.85);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    color: var(--text-muted);
-    font-size: 14px;
-    font-weight: 500;
-    text-align: left;
-    transition: all 0.2s ease;
-    cursor: pointer;
-}
-.estimator-pill:hover {
-    border-color: var(--border-hover);
-    color: #ffffff;
-}
-.estimator-pill.active {
-    background: rgba(57, 132, 255, 0.12);
-    border-color: var(--blue);
-    color: #ffffff;
-    box-shadow: 0 0 16px rgba(57, 132, 255, 0.25);
-}
-.estimator-pills-multi {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 10px;
-}
-.estimator-pill-check {
-    padding: 12px 16px;
-    background: rgba(15, 19, 26, 0.85);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    color: var(--text-dim);
-    font-size: 13px;
-    font-weight: 500;
-    text-align: left;
-    transition: all 0.2s ease;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    cursor: pointer;
-}
-.estimator-pill-check:hover {
-    border-color: var(--border-hover);
-    color: var(--text-muted);
-}
-.estimator-pill-check.selected {
-    background: rgba(57, 132, 255, 0.15);
-    border-color: rgba(57, 132, 255, 0.6);
-    color: #ffffff;
-}
-.pill-check-icon {
-    font-weight: 700;
-    color: var(--blue-light);
-}
-.estimator-result-bar {
-    margin-top: 28px;
-    padding-top: 24px;
-    border-top: 1px solid var(--border);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-.result-details {
-    display: flex;
-    gap: 36px;
-    flex-wrap: wrap;
-}
-.result-item {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-.result-meta {
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--text-dim);
-}
-.result-value {
-    font-family: "Space Grotesk", sans-serif;
-    font-size: 24px;
-    font-weight: 700;
-    color: #ffffff;
-}
-.result-usd {
-    font-size: 13px;
-    color: var(--blue-light);
-}
-.form-highlight {
-    animation: formFlash 1.5s ease;
-}
-@keyframes formFlash {
-    0%, 100% { border-color: rgba(255, 255, 255, 0.08); box-shadow: none; }
-    50% { border-color: var(--blue); box-shadow: 0 0 25px rgba(57, 132, 255, 0.35); }
-}
-
-/* 7. RESPONSIVE BREAKPOINTS FOR NEW FEATURES */
+/* 4. RESPONSIVE BREAKPOINTS FOR NEW FEATURES */
 @media (max-width: 1024px) {
     .advantage-main {
         grid-template-columns: 1fr;
@@ -3288,22 +2980,8 @@ body.cursor-hidden .cursor-follower {
     .advantage-stats {
         justify-content: flex-start;
     }
-    .engagement-grid {
-        grid-template-columns: 1fr;
-    }
 }
 @media (max-width: 768px) {
-    .estimator-card {
-        padding: 24px 20px;
-    }
-    .estimator-result-bar {
-        flex-direction: column;
-        align-items: stretch;
-    }
-    .estimator-result-bar button {
-        width: 100%;
-        justify-content: center;
-    }
     .partners-grid {
         gap: 20px 32px;
     }
