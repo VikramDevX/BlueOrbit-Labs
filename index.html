@@ -78,11 +78,11 @@
             <!-- Desktop Navigation -->
             <nav class="nav-links">
                 <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#services" class="nav-link">Services</a>
                 <a href="#work" class="nav-link">Work</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#models" class="nav-link">Engagement</a>
                 <a href="#process" class="nav-link">Process</a>
-                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#about" class="nav-link">About</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </nav>
 
@@ -106,10 +106,11 @@
         <div class="mobile-menu-inner">
             <nav>
                 <a href="#home" class="mobile-link">Home</a>
-                <a href="#about" class="mobile-link">About</a>
-                <a href="#services" class="mobile-link">Services</a>
                 <a href="#work" class="mobile-link">Work</a>
+                <a href="#services" class="mobile-link">Services</a>
+                <a href="#models" class="mobile-link">Engagement Models</a>
                 <a href="#process" class="mobile-link">Process</a>
+                <a href="#about" class="mobile-link">About</a>
                 <a href="#faq" class="mobile-link">FAQ</a>
                 <a href="#contact" class="mobile-link">Contact</a>
             </nav>
@@ -141,17 +142,19 @@
 
             <div class="hero-container">
 
-                <!-- Live Availability Badge -->
+                <!-- Live Availability Badge with Real-time Clock -->
                 <div class="hero-label reveal">
                     <span class="status-dot pulse"></span>
-                    <span>Available for Q2/Q3 Projects • 2 Client Slots Open</span>
+                    <span class="status-text">Studio Active • New Delhi <span id="studioClock">09:30 PM IST</span> • Accepting Projects for 2026</span>
                 </div>
 
-                <!-- Main Heading -->
+                <!-- Main Heading with Dynamic Rotator -->
                 <h1 class="hero-title reveal">
                     We craft
-                    <span class="gradient-text">digital experiences</span>
-                    that move brands forward.
+                    <span class="hero-rotator-wrap">
+                        <span class="gradient-text hero-rotator" id="heroRotator">high-converting websites</span>
+                    </span>
+                    <br>that move brands forward.
                 </h1>
 
                 <!-- Hero Bottom & Description -->
@@ -207,6 +210,64 @@
                 <div class="orbit-core"></div>
             </div>
 
+        </section>
+
+
+        <!-- ================= CLIENT & PARTNER BRAND BAR ================= -->
+        <section class="partners-bar-section" aria-label="Client &amp; Partner Brands">
+            <div class="partners-container">
+                <p class="partners-label">Trusted by innovative founders, fast-growing startups &amp; ambitious brands worldwide</p>
+                <div class="partners-grid">
+                    <div class="partner-logo-item">
+                        <svg class="partner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                        <span class="partner-name">BELLA VISTA</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <svg class="partner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                            <polyline points="2 17 12 22 22 17"/>
+                            <polyline points="2 12 12 17 22 12"/>
+                        </svg>
+                        <span class="partner-name">NEON COLLECTIVE</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <svg class="partner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M3 9h18M9 21V9"/>
+                        </svg>
+                        <span class="partner-name">VANTA STUDIO</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <svg class="partner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                            <line x1="12" y1="19" x2="12" y2="23"/>
+                            <line x1="8" y1="23" x2="16" y2="23"/>
+                        </svg>
+                        <span class="partner-name">NOVA AUDIO</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <svg class="partner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="12" r="10"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/>
+                            <line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/>
+                            <line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/>
+                            <line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/>
+                        </svg>
+                        <span class="partner-name">AURA LABS</span>
+                    </div>
+                    <div class="partner-logo-item">
+                        <svg class="partner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                        </svg>
+                        <span class="partner-name">NEXUS VENTURES</span>
+                    </div>
+                </div>
+            </div>
         </section>
 
 
@@ -339,6 +400,29 @@
                         <span class="value-number">04</span>
                         <strong>Obsession With Detail</strong>
                         <p>From subtle micro-interactions to precision spacing, we obsess over the details others ignore.</p>
+                    </div>
+                </div>
+
+                <!-- The Studio Advantage Callout -->
+                <div class="studio-advantage-card about-reveal">
+                    <div class="advantage-badge">The Studio Advantage</div>
+                    <div class="advantage-main">
+                        <div class="advantage-copy">
+                            <h3>Senior Talent Only. Zero Account Managers.</h3>
+                            <p>
+                                When you partner with BlueOrbit Labs, you collaborate directly with principal designers and senior engineers. No junior handoffs, no bureaucratic layers, and no games—just direct, high-velocity execution from kickoff to launch.
+                            </p>
+                        </div>
+                        <div class="advantage-stats">
+                            <div class="adv-stat">
+                                <span class="adv-number">1 : 1</span>
+                                <span class="adv-label">Direct founder &amp; tech lead collaboration</span>
+                            </div>
+                            <div class="adv-stat">
+                                <span class="adv-number">0</span>
+                                <span class="adv-label">Junior interns or agency middlemen</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -513,13 +597,13 @@
 
                 <!-- Interactive Category Filter Tabs -->
                 <div class="portfolio-filter-bar work-reveal" role="tablist">
-                    <button type="button" class="filter-btn active" data-filter="all">All Projects (6)</button>
-                    <button type="button" class="filter-btn" data-filter="web">Websites (2)</button>
+                    <button type="button" class="filter-btn active" data-filter="all">All Projects (5)</button>
+                    <button type="button" class="filter-btn" data-filter="web">Websites (1)</button>
                     <button type="button" class="filter-btn" data-filter="branding">Branding &amp; Identity (2)</button>
                     <button type="button" class="filter-btn" data-filter="campaigns">Campaigns &amp; Media (2)</button>
                 </div>
 
-                <!-- Project Grid (All 6 Commercial Projects with Quick View triggers) -->
+                <!-- Project Grid (5 Commercial Projects with Quick View triggers) -->
                 <div class="project-grid work-reveal">
 
                     <!-- PROJECT 01: BELLA VISTA (Web) -->
@@ -548,6 +632,7 @@
                                     A luxury restaurant digital experience featuring cinematic visuals, elegant interactions,
                                     and a seamless WhatsApp reservation flow.
                                 </p>
+                                <div class="project-impact-badge">📈 +140% Table Bookings Post-Launch</div>
                                 <div class="project-card-tags">
                                     <span>UI/UX</span>
                                     <span>Web Development</span>
@@ -583,6 +668,7 @@
                                     A high-octane advertising and visual campaign spanning posters, digital creatives,
                                     tickets, banners, and festival announcements.
                                 </p>
+                                <div class="project-impact-badge">🎟 12,000+ Attendees • Sold Out Festival</div>
                                 <div class="project-card-tags">
                                     <span>Campaign Design</span>
                                     <span>Art Direction</span>
@@ -618,6 +704,7 @@
                                     A minimalist identity and print collateral system designed for a contemporary
                                     architecture studio, combining editorial typography with monochrome tones.
                                 </p>
+                                <div class="project-impact-badge">📐 Luxury Minimalist Identity Suite</div>
                                 <div class="project-card-tags">
                                     <span>Brand Identity</span>
                                     <span>Print Collateral</span>
@@ -653,6 +740,7 @@
                                     A multi-channel digital advertising suite for wireless earbuds engineered to stop the
                                     scroll and convert on modern social feeds.
                                 </p>
+                                <div class="project-impact-badge">🚀 35,000+ Reach • 3.8% CTR</div>
                                 <div class="project-card-tags">
                                     <span>Product Ads</span>
                                     <span>Social Media</span>
@@ -688,45 +776,11 @@
                                     A distinctive geometric brand mark designed to give an ambitious company an instantly
                                     recognizable presence across physical and digital touchpoints.
                                 </p>
+                                <div class="project-impact-badge">✨ Global Scalable Vector Mark</div>
                                 <div class="project-card-tags">
                                     <span>Logo System</span>
                                     <span>Vector Geometry</span>
                                     <span>Scalable Mark</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- PROJECT 06: VIKRAM DEV STUDIO (Web) -->
-                    <div class="project project-panel project-link" data-category="web">
-                        <div class="project-visual">
-                            <div class="project-card-header">
-                                <span class="project-badge">Editorial Web Experience</span>
-                                <button type="button" class="project-quick-view-btn" data-project="vikram-studio"
-                                    aria-label="Quick preview Vikram Dev Studio">
-                                    <span>Quick View</span> 👁
-                                </button>
-                                <span class="project-card-number">06</span>
-                            </div>
-
-                            <a href="project-01.html" class="project-image-slot" aria-label="View Vikram Dev Studio Case Study">
-                                <img src="assets/portfolio project/1.png" alt="Vikram Studio Editorial Web Experience"
-                                    class="project-card-image project-card-image-contain" loading="lazy">
-                            </a>
-
-                            <div class="project-card-copy">
-                                <h3>
-                                    <a href="project-01.html">Vikram Dev <span>Studio</span></a>
-                                    <a href="project-01.html" class="project-card-arrow">↗</a>
-                                </h3>
-                                <p>
-                                    An editorial portfolio experience built from the ground up featuring custom cursor physics,
-                                    dynamic dark surfaces, and fluid typographic rhythm.
-                                </p>
-                                <div class="project-card-tags">
-                                    <span>Front-End Dev</span>
-                                    <span>Editorial Layout</span>
-                                    <span>Micro-Interactions</span>
                                 </div>
                             </div>
                         </div>
@@ -890,12 +944,114 @@
         </section>
 
 
+        <!-- ================= ENGAGEMENT MODELS (WAYS OF WORKING) ================= -->
+        <section class="engagement-section section" id="models">
+            <div class="container engagement-container">
+
+                <div class="engagement-header reveal">
+                    <div class="section-label">
+                        <span>05</span>
+                        <span class="section-label-line"></span>
+                        <span class="label-text">Ways of Working</span>
+                    </div>
+
+                    <h2 class="engagement-heading">
+                        Transparent engagement models.
+                        <span>Engineered for momentum.</span>
+                    </h2>
+
+                    <p class="engagement-intro">
+                        Whether you need a full turnkey digital launch or continuous monthly design and engineering velocity, we offer flexible, flat-fee models with zero hidden surprises.
+                    </p>
+                </div>
+
+                <div class="engagement-grid">
+
+                    <!-- Model 01: Project Sprint -->
+                    <div class="engagement-card reveal">
+                        <div class="engagement-top">
+                            <span class="model-badge">Fixed Scope</span>
+                            <h3 class="model-title">Project Sprint</h3>
+                            <p class="model-sub">Ideal for discrete product launches, high-converting websites, or brand identities.</p>
+                            <div class="model-timeline">
+                                <span>⏱ Duration:</span> <strong>2 – 4 Weeks</strong>
+                            </div>
+                        </div>
+                        <ul class="model-features">
+                            <li><span>✓</span> Dedicated design &amp; dev team</li>
+                            <li><span>✓</span> Weekly milestone reviews &amp; Figma access</li>
+                            <li><span>✓</span> Full source code &amp; design asset transfer</li>
+                            <li><span>✓</span> 30-day post-launch warranty &amp; support</li>
+                        </ul>
+                        <div class="engagement-cta-wrap">
+                            <a href="#contact" class="secondary-button model-cta" data-preselect="Websites & Digital Experiences">
+                                <span>Book a Sprint</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Model 02: Dedicated Retainer (Featured) -->
+                    <div class="engagement-card featured reveal">
+                        <div class="model-popular-tag">Most In Demand</div>
+                        <div class="engagement-top">
+                            <span class="model-badge">Dedicated Velocity</span>
+                            <h3 class="model-title">Studio Retainer</h3>
+                            <p class="model-sub">Continuous design, development, and conversion optimization for high-growth startups.</p>
+                            <div class="model-timeline">
+                                <span>⏱ Cadence:</span> <strong>Monthly Subscription</strong>
+                            </div>
+                        </div>
+                        <ul class="model-features">
+                            <li><span>✓</span> Priority queue with 48h task turnaround</li>
+                            <li><span>✓</span> Direct Slack / WhatsApp communication channel</li>
+                            <li><span>✓</span> Unlimited revisions within active requests</li>
+                            <li><span>✓</span> Pause or cancel anytime • Zero lock-in</li>
+                        </ul>
+                        <div class="engagement-cta-wrap">
+                            <a href="#contact" class="primary-button magnetic model-cta" data-preselect="Ongoing Retainer / Support">
+                                <span>Secure a Retainer</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Model 03: Brand Foundation Suite -->
+                    <div class="engagement-card reveal">
+                        <div class="engagement-top">
+                            <span class="model-badge">Complete Identity</span>
+                            <h3 class="model-title">Brand Foundation</h3>
+                            <p class="model-sub">End-to-end visual systems for new ventures or companies undergoing full repositioning.</p>
+                            <div class="model-timeline">
+                                <span>⏱ Duration:</span> <strong>2 – 3 Weeks</strong>
+                            </div>
+                        </div>
+                        <ul class="model-features">
+                            <li><span>✓</span> Primary, secondary &amp; responsive logo marks</li>
+                            <li><span>✓</span> Complete Brand Guidelines Book (PDF &amp; Figma)</li>
+                            <li><span>✓</span> Color theory palette &amp; typography hierarchies</li>
+                            <li><span>✓</span> Social media kits &amp; vector collateral</li>
+                        </ul>
+                        <div class="engagement-cta-wrap">
+                            <a href="#contact" class="secondary-button model-cta" data-preselect="Brand Systems & Identity">
+                                <span>Build Brand Suite</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
         <!-- ================= CLIENT TESTIMONIALS ================= -->
         <section class="testimonials-section section" id="testimonials">
             <div class="container testimonials-container">
 
                 <div class="section-label testimonial-reveal">
-                    <span>05</span>
+                    <span>06</span>
                     <span class="section-label-line"></span>
                     <span>Client Stories</span>
                 </div>
@@ -971,7 +1127,7 @@
             <div class="container faq-container">
 
                 <div class="section-label faq-reveal">
-                    <span>06</span>
+                    <span>07</span>
                     <span class="section-label-line"></span>
                     <span>Frequently Asked Questions</span>
                 </div>
@@ -1077,9 +1233,80 @@
                 <!-- Section Label -->
                 <div class="contact-header contact-reveal">
                     <div class="section-label">
-                        <span>07</span>
+                        <span>08</span>
                         <span class="section-label-line"></span>
                         <span>Start a Conversation</span>
+                    </div>
+                </div>
+
+                <!-- Interactive Project Cost & Scope Estimator Widget -->
+                <div class="estimator-wrap contact-reveal" id="estimator">
+                    <div class="estimator-card">
+                        <div class="estimator-head">
+                            <div>
+                                <span class="estimator-badge">⚡ Interactive Scope &amp; Cost Calculator</span>
+                                <h3 class="estimator-title">Estimate your project in seconds.</h3>
+                            </div>
+                            <span class="estimator-tagline">Transparent ballpark pricing guide</span>
+                        </div>
+
+                        <!-- Step 1: Project Type -->
+                        <div class="estimator-group">
+                            <label class="estimator-label">1. Select Primary Service</label>
+                            <div class="estimator-pills" id="estimatorServicePills">
+                                <button type="button" class="estimator-pill active" data-service="Websites & Digital Experiences" data-base="75000" data-budget="₹75,000 – ₹1,50,000 (~$900 – $1,800)" data-timeline="2 – 4 Weeks">
+                                    🌐 Websites &amp; Experiences
+                                </button>
+                                <button type="button" class="estimator-pill" data-service="Brand Systems & Identity" data-base="45000" data-budget="₹35,000 – ₹75,000 (~$450 – $900)" data-timeline="2 – 3 Weeks">
+                                    🎨 Brand Systems &amp; Identity
+                                </button>
+                                <button type="button" class="estimator-pill" data-service="Commercial Campaigns & Advertising" data-base="40000" data-budget="₹35,000 – ₹75,000 (~$450 – $900)" data-timeline="1 – 2 Weeks">
+                                    📣 Campaigns &amp; Advertising
+                                </button>
+                                <button type="button" class="estimator-pill" data-service="Full Brand + Website Package" data-base="150000" data-budget="₹1,50,000 – ₹3,00,000 (~$1,800 – $3,600)" data-timeline="3 – 5 Weeks">
+                                    🚀 Full Brand + Web Package
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Add-ons -->
+                        <div class="estimator-group">
+                            <label class="estimator-label">2. Select Scope Add-ons (Optional)</label>
+                            <div class="estimator-pills-multi" id="estimatorAddonPills">
+                                <button type="button" class="estimator-pill-check" data-cost="25000" data-name="Interactive 3D / WebGL / Physics">
+                                    <span class="pill-check-icon">+</span> Interactive WebGL / Physics
+                                </button>
+                                <button type="button" class="estimator-pill-check" data-cost="20000" data-name="CMS / Dynamic Content System">
+                                    <span class="pill-check-icon">+</span> CMS / Dynamic Content
+                                </button>
+                                <button type="button" class="estimator-pill-check" data-cost="15000" data-name="Technical SEO & Core Web Vitals">
+                                    <span class="pill-check-icon">+</span> Core Web Vitals SEO
+                                </button>
+                                <button type="button" class="estimator-pill-check" data-cost="30000" data-name="Express Priority Sprint">
+                                    <span class="pill-check-icon">⚡</span> Express Fast-Track Delivery
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Real-time Output & Apply Button -->
+                        <div class="estimator-result-bar">
+                            <div class="result-details">
+                                <div class="result-item">
+                                    <span class="result-meta">Ballpark Estimate</span>
+                                    <strong class="result-value" id="estPriceDisplay">₹75,000 – ₹1,20,000</strong>
+                                    <span class="result-usd" id="estUsdDisplay">(~$900 – $1,450 USD)</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-meta">Estimated Timeline</span>
+                                    <strong class="result-value" id="estTimelineDisplay">2 – 4 Weeks</strong>
+                                    <span class="result-usd">Dedicated Sprint</span>
+                                </div>
+                            </div>
+                            <button type="button" class="primary-button magnetic" id="applyEstimatorBtn">
+                                <span>Apply to Enquiry Form ↓</span>
+                                <span>↗</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
 
@@ -1114,6 +1341,14 @@
                                 <span>Direct Email</span>
                                 <a href="mailto:blueorbitlabspvtltd@gmail.com">
                                     blueorbitlabspvtltd@gmail.com
+                                </a>
+                            </div>
+
+                            <div class="contact-detail">
+                                <span>Quick Chat (WhatsApp)</span>
+                                <a href="https://wa.me/?text=Hi%20BlueOrbit%20Labs%2C%20I%20would%20like%20to%20discuss%20a%20new%20project"
+                                    target="_blank" rel="noopener">
+                                    Chat with Studio Lead ↗
                                 </a>
                             </div>
 
@@ -1331,6 +1566,10 @@
                 </div>
 
                 <div class="footer-social">
+                    <a href="https://wa.me/?text=Hi%20BlueOrbit%20Labs%2C%20I%20would%20like%20to%20discuss%20a%20new%20project"
+                        target="_blank" rel="noopener">
+                        WhatsApp ↗
+                    </a>
                     <a href="https://www.instagram.com/blueorbitlabs?igsh=cmt5N244amtoMHBi&igsi=cmt5N244amtoMHBi"
                         target="_blank" rel="noopener">
                         Instagram ↗
