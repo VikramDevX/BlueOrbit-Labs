@@ -187,7 +187,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "UI/UX & Web Development",
             tech: "HTML5 • CSS3 • JavaScript",
             images: ["assets/Bella Vista/1.png", "assets/Bella Vista/2.png"],
-            caseStudyUrl: "project-03.html",
+            caseStudyUrl: "project-01.html",
             liveUrl: null
         },
         "neon-festival": {
@@ -198,7 +198,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "Campaign Design & Art Direction",
             tech: "Figma • Adobe Suite • Vector System",
             images: ["assets/Ads Campaign/1.png", "assets/Ads Campaign/2.png"],
-            caseStudyUrl: "project-04.html",
+            caseStudyUrl: "project-02.html",
             liveUrl: null
         },
         "vanta-architecture": {
@@ -209,7 +209,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "Brand Identity & Print Design",
             tech: "Stationery System • Custom Typography",
             images: ["assets/Graphic Design/1.png"],
-            caseStudyUrl: "project-05.html",
+            caseStudyUrl: "project-03.html",
             liveUrl: null
         },
         "nova-audio": {
@@ -220,7 +220,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "Product Advertising & Social Launch",
             tech: "Social Ad Suite • Digital Launch",
             images: ["assets/SOCIAL MEDIA/1.png"],
-            caseStudyUrl: "project-06.html",
+            caseStudyUrl: "project-04.html",
             liveUrl: null
         },
         "aura-identity": {
@@ -231,8 +231,19 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "Brand Strategy & Logo Design",
             tech: "Vector Geometry • Brand Guidelines",
             images: ["assets/Logo Design/1.png"],
-            caseStudyUrl: "project-02.html",
+            caseStudyUrl: "project-05.html",
             liveUrl: null
+        },
+        "aura-atelier": {
+            title: "Aura & Atelier Interior Design",
+            category: "Website & Spatial Experience",
+            desc: "A luxury digital presence and portfolio crafted for an interior design studio—reflecting timeless elegance, architectural precision, bespoke spatial galleries, and a seamless client inquiry flow.",
+            client: "Aura & Atelier Studio",
+            service: "UI/UX & Web Development",
+            tech: "HTML5 • CSS3 • JavaScript",
+            images: ["assets/Aura & Atleir/1.png", "assets/Aura & Atleir/2.png"],
+            caseStudyUrl: "project-06.html",
+            liveUrl: "https://atelierinteriors.vercel.app/"
         }
     };
 
