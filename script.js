@@ -702,66 +702,42 @@ document.addEventListener("DOMContentLoaded", () => {
     /* =========================================================
        15. WEB3FORMS ASYNC SUBMISSION
     ========================================================= */
-    const contactForm = document.getElementById("contactForm");
-    const contactFormStatus = document.getElementById("contactFormStatus");
-    const contactSubmit = document.getElementById("contactSubmit");
+   const form = document.getElementById('form');
+const submitBtn = form.querySelector('button[type="submit"]');
 
-    if (contactForm && contactSubmit) {
-        contactForm.addEventListener("submit", async (e) => {
-            e.preventDefault();
+form.addEventListener('submit', async (e) => {
+    e.preventDefault();
 
-            if (!contactForm.checkValidity()) {
-                contactForm.reportValidity();
-                return;
-            }
+    const formData = new FormData(form);
+    formData.append("access_key", "679ec4d7-df71-4233-8a92-6cc0b7d38863");
 
-            const btnTextEl = contactSubmit.querySelector("span");
-            const originalText = btnTextEl ? btnTextEl.textContent : "Send enquiry";
+    const originalText = submitBtn.textContent;
 
-            contactSubmit.disabled = true;
-            if (btnTextEl) btnTextEl.textContent = "Sending enquiry…";
+    submitBtn.textContent = "Sending...";
+    submitBtn.disabled = true;
 
-            if (contactFormStatus) {
-                contactFormStatus.className = "contact-form-status pending";
-                contactFormStatus.textContent = "Connecting to BlueOrbit…";
-            }
-
-            const formData = new FormData(contactForm);
-            const payload = Object.fromEntries(formData.entries());
-
-            try {
-                const response = await fetch("https://api.web3forms.com/submit", {
-                    method: "POST",
-                    headers: {
-                        "Content-Type": "application/json",
-                        Accept: "application/json"
-                    },
-                    body: JSON.stringify(payload)
-                });
-
-                const result = await response.json();
-
-                if (!response.ok || !result.success) {
-                    throw new Error(result.message || "Failed to submit enquiry.");
-                }
-
-                if (contactFormStatus) {
-                    contactFormStatus.className = "contact-form-status success";
-                    contactFormStatus.textContent = "Enquiry received! We'll reply within 1–2 business days.";
-                }
-                contactForm.reset();
-            } catch (error) {
-                console.error("Contact Form Submission Error:", error);
-                if (contactFormStatus) {
-                    contactFormStatus.className = "contact-form-status error";
-                    contactFormStatus.textContent = "Something went wrong. Please email us at blueorbitlabspvtltd@gmail.com";
-                }
-            } finally {
-                contactSubmit.disabled = false;
-                if (btnTextEl) btnTextEl.textContent = originalText;
-            }
+    try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: formData
         });
+
+        const data = await response.json();
+
+        if (response.ok) {
+            alert("Success! Your message has been sent.");
+            form.reset();
+        } else {
+            alert("Error: " + data.message);
+        }
+
+    } catch (error) {
+        alert("Something went wrong. Please try again.");
+    } finally {
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
     }
+});
 
 
     /* =========================================================
