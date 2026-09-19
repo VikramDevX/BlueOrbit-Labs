@@ -700,44 +700,79 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /* =========================================================
-       15. WEB3FORMS ASYNC SUBMISSION
+       15. WEB3FORMS ASYNC SUBMISSION (PROJECT ENQUIRY FORM)
     ========================================================= */
-   const form = document.getElementById('form');
-const submitBtn = form.querySelector('button[type="submit"]');
+    const contactForm = document.getElementById("contactForm");
+    const contactSubmit = document.getElementById("contactSubmit");
+    const contactFormStatus = document.getElementById("contactFormStatus");
 
-form.addEventListener('submit', async (e) => {
-    e.preventDefault();
+    if (contactForm && contactSubmit) {
+        contactForm.addEventListener("submit", async (e) => {
+            e.preventDefault();
 
-    const formData = new FormData(form);
-    formData.append("access_key", "679ec4d7-df71-4233-8a92-6cc0b7d38863");
+            // Client-side validation check
+            if (!contactForm.checkValidity()) {
+                contactForm.reportValidity();
+                if (contactFormStatus) {
+                    contactFormStatus.className = "contact-form-status error";
+                    contactFormStatus.textContent = "Please fill in all required fields marked with *";
+                }
+                return;
+            }
 
-    const originalText = submitBtn.textContent;
+            const btnSpan = contactSubmit.querySelector("span");
+            const originalBtnText = btnSpan ? btnSpan.textContent : "Send Enquiry";
 
-    submitBtn.textContent = "Sending...";
-    submitBtn.disabled = true;
+            contactSubmit.disabled = true;
+            if (btnSpan) btnSpan.textContent = "Sending enquiry...";
 
-    try {
-        const response = await fetch("https://api.web3forms.com/submit", {
-            method: "POST",
-            body: formData
+            if (contactFormStatus) {
+                contactFormStatus.className = "contact-form-status pending";
+                contactFormStatus.textContent = "Sending your message to BlueOrbit Labs...";
+            }
+
+            const formData = new FormData(contactForm);
+            if (!formData.get("access_key")) {
+                formData.append("access_key", "679ec4d7-df71-4233-8a92-6cc0b7d38863");
+            }
+
+            const payload = Object.fromEntries(formData.entries());
+
+            try {
+                const response = await fetch("https://api.web3forms.com/submit", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        Accept: "application/json"
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                const data = await response.json();
+
+                if (response.ok && data.success) {
+                    if (contactFormStatus) {
+                        contactFormStatus.className = "contact-form-status success";
+                        contactFormStatus.textContent = "Thank you! Your enquiry has been received. We'll reply within 1–2 business days.";
+                    }
+                    contactForm.reset();
+                } else {
+                    throw new Error(data.message || "Failed to send enquiry.");
+                }
+            } catch (error) {
+                console.error("Contact Form Submission Error:", error);
+                if (contactFormStatus) {
+                    contactFormStatus.className = "contact-form-status error";
+                    contactFormStatus.textContent = error.message && error.message !== "Failed to send enquiry."
+                        ? `Submission error: ${error.message}`
+                        : "Something went wrong sending your enquiry. Please email us directly at hello@blueorbitlabs.com.";
+                }
+            } finally {
+                contactSubmit.disabled = false;
+                if (btnSpan) btnSpan.textContent = originalBtnText;
+            }
         });
-
-        const data = await response.json();
-
-        if (response.ok) {
-            alert("Success! Your message has been sent.");
-            form.reset();
-        } else {
-            alert("Error: " + data.message);
-        }
-
-    } catch (error) {
-        alert("Something went wrong. Please try again.");
-    } finally {
-        submitBtn.textContent = originalText;
-        submitBtn.disabled = false;
     }
-});
 
 
     /* =========================================================
