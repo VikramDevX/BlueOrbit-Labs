@@ -1,0 +1,19 @@
+/bella-vista         /bella-vista.html         200
+/neon-festival       /neon-festival.html       200
+/vanta-architecture  /vanta-architecture.html  200
+/nova-audio          /nova-audio.html          200
+/aura-identity       /aura-identity.html       200
+/aura-atelier        /aura-atelier.html        200
+
+/project-01          /bella-vista.html         301
+/project-01.html     /bella-vista.html         301
+/project-02          /neon-festival.html       301
+/project-02.html     /neon-festival.html       301
+/project-03          /vanta-architecture.html  301
+/project-03.html     /vanta-architecture.html  301
+/project-04          /nova-audio.html          301
+/project-04.html     /nova-audio.html          301
+/project-05          /aura-identity.html       301
+/project-05.html     /aura-identity.html       301
+/project-06          /aura-atelier.html        301
+/project-06.html     /aura-atelier.html        301

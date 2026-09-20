@@ -187,7 +187,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "UI/UX & Web Development",
             tech: "HTML5 • CSS3 • JavaScript",
             images: ["assets/Bella Vista/1.png", "assets/Bella Vista/2.png"],
-            caseStudyUrl: "project-01.html",
+            caseStudyUrl: "bella-vista",
             liveUrl: null
         },
         "neon-festival": {
@@ -198,7 +198,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "Campaign Design & Art Direction",
             tech: "Figma • Adobe Suite • Vector System",
             images: ["assets/Ads Campaign/1.png", "assets/Ads Campaign/2.png"],
-            caseStudyUrl: "project-02.html",
+            caseStudyUrl: "neon-festival",
             liveUrl: null
         },
         "vanta-architecture": {
@@ -209,7 +209,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "Brand Identity & Print Design",
             tech: "Stationery System • Custom Typography",
             images: ["assets/Graphic Design/1.png"],
-            caseStudyUrl: "project-03.html",
+            caseStudyUrl: "vanta-architecture",
             liveUrl: null
         },
         "nova-audio": {
@@ -220,7 +220,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "Product Advertising & Social Launch",
             tech: "Social Ad Suite • Digital Launch",
             images: ["assets/SOCIAL MEDIA/1.png"],
-            caseStudyUrl: "project-04.html",
+            caseStudyUrl: "nova-audio",
             liveUrl: null
         },
         "aura-identity": {
@@ -231,7 +231,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "Brand Strategy & Logo Design",
             tech: "Vector Geometry • Brand Guidelines",
             images: ["assets/Logo Design/1.png"],
-            caseStudyUrl: "project-05.html",
+            caseStudyUrl: "aura-identity",
             liveUrl: null
         },
         "aura-atelier": {
@@ -242,7 +242,7 @@ document.addEventListener("DOMContentLoaded", () => {
             service: "UI/UX & Web Development",
             tech: "HTML5 • CSS3 • JavaScript",
             images: ["assets/Aura & Atleir/1.png", "assets/Aura & Atleir/2.png"],
-            caseStudyUrl: "project-06.html",
+            caseStudyUrl: "aura-atelier",
             liveUrl: "https://atelierinteriors.vercel.app/"
         }
     };
@@ -797,6 +797,30 @@ document.addEventListener("DOMContentLoaded", () => {
         };
         updateClock();
         setInterval(updateClock, 30000);
+    }
+
+
+    /* =========================================================
+       17. CLEAN EXTENSIONLESS URL ADDRESS BAR SANITIZER
+    ========================================================= */
+    try {
+        if (window.location.protocol.startsWith("http")) {
+            const path = window.location.pathname;
+            if (path.endsWith(".html")) {
+                const cleanPath = path.replace(/\/index\.html$/, "/").replace(/\.html$/, "");
+                window.history.replaceState(null, "", cleanPath + window.location.search + window.location.hash);
+            }
+        } else if (window.location.protocol === "file:") {
+            // Local file:// double-click compatibility: ensure extensionless links resolve to .html files
+            document.querySelectorAll("a[href]").forEach((link) => {
+                const href = link.getAttribute("href");
+                if (href && !href.includes(":") && !href.includes("#") && !href.endsWith(".html") && !href.endsWith("/")) {
+                    link.setAttribute("href", href + ".html");
+                }
+            });
+        }
+    } catch (e) {
+        // Fallback gracefully if history API is restricted
     }
 
 });
