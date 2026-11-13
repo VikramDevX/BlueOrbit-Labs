@@ -197,7 +197,7 @@ document.addEventListener("DOMContentLoaded", () => {
             client: "Vishal Metal Industries",
             service: "UI/UX & Web Development",
             tech: "HTML5 • CSS3 • JavaScript",
-            images: ["assets/Vishal Metal/1.png", "assets/Vishal Metal/2.png"],
+            images: ["assets/Vishal Metal/1.jpg", "assets/Vishal Metal/2.png"],
             caseStudyUrl: "vishal-metal",
             liveUrl: "https://www.vishalmetal.in/"
         },
