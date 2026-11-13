@@ -1,5 +1,7 @@
 /bella-vista         /bella-vista.html         200
-/neon-festival       /neon-festival.html       200
+/vishal-metal        /vishal-metal.html        200
+/neon-festival       /vishal-metal.html        301
+/neon-festival.html  /vishal-metal.html        301
 /vanta-architecture  /vanta-architecture.html  200
 /nova-audio          /nova-audio.html          200
 /aura-identity       /aura-identity.html       200
@@ -7,8 +9,8 @@
 
 /project-01          /bella-vista.html         301
 /project-01.html     /bella-vista.html         301
-/project-02          /neon-festival.html       301
-/project-02.html     /neon-festival.html       301
+/project-02          /vishal-metal.html        301
+/project-02.html     /vishal-metal.html        301
 /project-03          /vanta-architecture.html  301
 /project-03.html     /vanta-architecture.html  301
 /project-04          /nova-audio.html          301

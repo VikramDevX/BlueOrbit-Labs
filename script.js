@@ -190,16 +190,16 @@ document.addEventListener("DOMContentLoaded", () => {
             caseStudyUrl: "bella-vista",
             liveUrl: null
         },
-        "neon-festival": {
-            title: "NEON Music & Design Festival",
-            category: "Visual Campaign & Art Direction",
-            desc: "A high-octane advertising and identity system spanning street posters, VIP passes, digital banner ads, and animated social creative kits engineered to stop the scroll.",
-            client: "NEON Collective",
-            service: "Campaign Design & Art Direction",
-            tech: "Figma • Adobe Suite • Vector System",
-            images: ["assets/Ads Campaign/1.png", "assets/Ads Campaign/2.png"],
-            caseStudyUrl: "neon-festival",
-            liveUrl: null
+        "vishal-metal": {
+            title: "Vishal Metal Industries",
+            category: "Website / Industrial & Export",
+            desc: "A modern B2B manufacturing and export digital platform engineered for Vishal Metal Industries—a premier stainless steel bright bar manufacturer and exporter. Features technical grade specifications (304, 304L, 316, 316L), dimensional tolerance tables (h9/h10/h11), and a streamlined WhatsApp RFQ procurement gateway.",
+            client: "Vishal Metal Industries",
+            service: "UI/UX & Web Development",
+            tech: "HTML5 • CSS3 • JavaScript",
+            images: ["assets/Vishal Metal/1.png", "assets/Vishal Metal/2.png"],
+            caseStudyUrl: "vishal-metal",
+            liveUrl: "https://www.vishalmetal.in/"
         },
         "vanta-architecture": {
             title: "VANTA Architecture Studio",
