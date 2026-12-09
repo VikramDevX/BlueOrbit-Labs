@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.blueorbitlabs.online/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Vishal%20Metal/1.jpg</image:loc>
+      <image:title>Vishal Metal Industries — Stainless Steel Bright Bars B2B Website by BlueOrbit Labs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Bella%20Vista/1.png</image:loc>
+      <image:title>Bella Vista Restaurant — Luxury Dining Website by BlueOrbit Labs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Aura%20%26%20Atleir/1.png</image:loc>
+      <image:title>Aura &amp; Atelier — Interior Design Website by BlueOrbit Labs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blueorbitlabs.online/bella-vista</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Bella%20Vista/1.png</image:loc>
+      <image:title>Bella Vista Restaurant Hero Website Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Bella%20Vista/2.png</image:loc>
+      <image:title>Bella Vista Restaurant Menu and Reservation Experience</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blueorbitlabs.online/vishal-metal</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Vishal%20Metal/1.jpg</image:loc>
+      <image:title>Vishal Metal Industries Website Case Study</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Vishal%20Metal/2.png</image:loc>
+      <image:title>Vishal Metal Industries Technical Specifications and Inquiry System</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blueorbitlabs.online/vanta-architecture</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Graphic%20Design/1.png</image:loc>
+      <image:title>VANTA Architecture Brand Identity and Print System</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blueorbitlabs.online/nova-audio</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/SOCIAL%20MEDIA/1.png</image:loc>
+      <image:title>NOVA Audio Wireless Earbuds Advertising Campaign</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blueorbitlabs.online/aura-identity</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Logo%20Design/1.png</image:loc>
+      <image:title>Aura Visual Identity and Geometric Logo System</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blueorbitlabs.online/aura-atelier</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Aura%20%26%20Atleir/1.png</image:loc>
+      <image:title>Aura &amp; Atelier Interior Design Studio Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.blueorbitlabs.online/assets/Aura%20%26%20Atleir/2.png</image:loc>
+      <image:title>Aura &amp; Atelier Spatial Portfolio Gallery</image:title>
+    </image:image>
+  </url>
+</urlset>

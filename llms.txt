@@ -1,0 +1,21 @@
+# BlueOrbit Labs
+
+> Independent digital design and web development agency based in New Delhi, India, partnering with ambitious startups, B2B manufacturers, hospitality brands, and founders worldwide.
+
+- Website: https://www.blueorbitlabs.online/
+- Email: info@blueorbitlabs.online
+- Instagram: https://www.instagram.com/blueorbitlabs
+
+## Core Services
+- Brand Systems & Identity: Logo design, visual identity, typography hierarchies, color systems, brand guidelines, and design systems.
+- Websites & Digital Experiences: Custom high-performance HTML5/CSS3/JS, React/Next.js, Webflow, and Shopify websites engineered for speed and conversion.
+- Commercial Campaigns & Media: Product advertising creatives, social media launch kits, and event/print collateral.
+- Launch, SEO & Growth: Technical SEO, Core Web Vitals optimization, speed audits, and ongoing maintenance retainers.
+
+## Selected Case Studies
+- [Bella Vista Restaurant](https://www.blueorbitlabs.online/bella-vista): Luxury hospitality website with interactive menus and WhatsApp table booking.
+- [Vishal Metal Industries](https://www.blueorbitlabs.online/vishal-metal): B2B stainless steel bright bar manufacturing & export platform with technical tolerance specs and WhatsApp RFQ gateway.
+- [VANTA Architecture](https://www.blueorbitlabs.online/vanta-architecture): Minimalist brand identity and tactile print collateral system.
+- [NOVA Audio](https://www.blueorbitlabs.online/nova-audio): Multi-channel consumer electronics product ad campaign.
+- [Aura Identity](https://www.blueorbitlabs.online/aura-identity): Scalable geometric brand mark and visual identity system.
+- [Aura & Atelier](https://www.blueorbitlabs.online/aura-atelier): Luxury interior design studio website and spatial portfolio.

@@ -765,7 +765,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     contactFormStatus.className = "contact-form-status error";
                     contactFormStatus.textContent = error.message && error.message !== "Failed to send enquiry."
                         ? `Submission error: ${error.message}`
-                        : "Something went wrong sending your enquiry. Please email us directly at hello@blueorbitlabs.com.";
+                        : "Something went wrong sending your enquiry. Please email us directly at info@blueorbitlabs.online.";
                 }
             } finally {
                 contactSubmit.disabled = false;
