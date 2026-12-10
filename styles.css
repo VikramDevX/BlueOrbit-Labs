@@ -230,31 +230,20 @@ body.cursor-hidden .cursor-follower {
 
 .loader-orbit-symbol {
     position: relative;
-    width: 56px;
-    height: 56px;
+    width: auto;
+    height: 64px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.loader-orbit-ring {
-    position: absolute;
-    width: 46px;
-    height: 46px;
-    border: 2px solid transparent;
-    border-top-color: var(--blue);
-    border-right-color: var(--blue-light);
-    border-radius: 50%;
-    animation: orbitSpin 1s linear infinite;
-}
-
-.loader-orbit-dot {
-    width: 14px;
-    height: 14px;
-    background: var(--blue);
-    border-radius: 50%;
-    box-shadow: 0 0 20px var(--blue);
-    animation: corePulse 1s ease-in-out infinite alternate;
+.loader-logo-img {
+    height: 54px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    filter: drop-shadow(0 0 22px rgba(57, 132, 255, 0.55));
+    animation: corePulse 1.1s ease-in-out infinite alternate;
 }
 
 .loader-brand-title {
@@ -336,43 +325,18 @@ body.cursor-hidden .cursor-follower {
     color: #ffffff;
 }
 
-.logo-mark {
-    position: relative;
-    width: 30px;
-    height: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.logo-img {
+    height: 28px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    filter: drop-shadow(0 0 12px rgba(57, 132, 255, 0.35));
+    transition: transform 0.3s var(--ease), filter 0.3s var(--ease);
 }
 
-.logo-mark::before {
-    content: "";
-    position: absolute;
-    width: 24px;
-    height: 24px;
-    border: 1.5px solid var(--blue);
-    border-radius: 50%;
-    transform: rotate(-25deg);
-    transition: border-color 0.3s ease;
-}
-
-.logo-mark::after {
-    content: "";
-    position: absolute;
-    width: 9px;
-    height: 9px;
-    background: var(--blue);
-    border-radius: 50%;
-    box-shadow: 0 0 16px var(--blue);
-    transition: background 0.3s ease, box-shadow 0.3s ease;
-}
-
-.logo-mark span {
-    position: absolute;
-    width: 32px;
-    height: 8px;
-    border-top: 1px solid rgba(255, 255, 255, 0.35);
-    transform: rotate(-30deg);
+.logo:hover .logo-img {
+    transform: scale(1.04);
+    filter: drop-shadow(0 0 16px rgba(57, 132, 255, 0.55));
 }
 
 .logo-text span {
@@ -2335,13 +2299,28 @@ body.cursor-hidden .cursor-follower {
 }
 
 .footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
     font-family: "Space Grotesk", sans-serif;
     font-size: 24px;
     font-weight: 700;
     color: #ffffff;
 }
 
-.footer-logo span {
+.footer-logo-img {
+    height: 32px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    filter: drop-shadow(0 0 12px rgba(57, 132, 255, 0.3));
+}
+
+.footer-logo-text {
+    color: #ffffff;
+}
+
+.footer-logo-text span {
     color: var(--blue-light);
 }
 
